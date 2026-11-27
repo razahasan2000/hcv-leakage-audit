@@ -207,7 +207,6 @@ def main():
     metrics = ["Accuracy (%)", "Macro F1 (5 classes)",
                "Macro F1 (4 real classes)", "Balanced accuracy"]
     g = res.groupby(["Variant", "Model"], sort=False)[metrics]
-    order = {v: i for i, v in enumerate(VARIANTS)}
     summary = (g.median()
                .rename(columns=lambda c: c + " median")
                .join(g.quantile(0.025).rename(columns=lambda c: c + " q025"))
