@@ -19,8 +19,7 @@ scaler Δ ≈ 0 (p >= 0.43), all three combined Δ ≈ 0 (p >= 0.45), whereas
 SMOTE-before-split alone carries the full +0.28 to +0.44 macro-F1
 (p = 1.8e-15).
 Evidence: `results/leakage_decomposition/decomposition_deltas.csv`,
-`decomposition_summary.csv`, `decomposition_50_seeds.csv`; Algorithm 1 in
-`latex/`.
+`decomposition_summary.csv`; Algorithm 1 in `latex/`.
 
 **Claim hygiene.** "First / to our knowledge" statements must be backed by a
 formal related-work search before submission (Web of Science / Scopus /
