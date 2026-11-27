@@ -1,1 +1,144 @@
-# hcv-leakage-audit
+# HCV Leakage Audit — leakage-free evaluation, factor-decomposed leakage ablation, and conformal prediction sets for HCV staging
+
+Companion code for a Q1 manuscript. This repository re-evaluates a published
+machine-learning pipeline for hepatitis-C staging on the UCI HCV cohort
+(615 patients, 9 serum analytes + Age/Sex), quantifies **exactly how much of
+its headline performance is evaluation bias rather than signal**, attributes
+the bias factor-by-factor, and adds **split-conformal prediction sets** as an
+uncertainty-aware alternative to single-label reporting.
+
+**The pipeline audited here** (impute all rows -> winsorise all rows -> SMOTE
+all rows -> scale all rows -> split) was replicated from a published study on
+the same dataset (Das et al., 2025, PLoS ONE; full citation in the manuscript).
+
+## Headline result (50 paired seeds, median, four real classes)
+
+| Model | Published order macro-F1 | Corrected order macro-F1 | Paired delta | Wilcoxon p |
+|---|---|---|---|---|
+| Logistic regression | 0.885 | 0.602 | +0.277 | 1.8e-15 |
+| Decision tree | 0.959 | 0.524 | +0.440 | 1.8e-15 |
+| Random forest | 0.994 | 0.608 | +0.388 | 1.8e-15 |
+| SVM | 0.992 | 0.610 | +0.385 | 1.8e-15 |
+
+Accuracy medians move from 90.75–99.25% (published order) to 87.6–92.5%
+(corrected order). **Every point of the gap is evaluation bias, not model
+skill**: re-introducing the three *mild* leaks (imputer, winsor limits or
+scaler fitted on all rows) individually or combined shifts macro-F1 by a
+median of ~0 (all two-sided Wilcoxon p >= 0.13), while **SMOTE before the
+split** carries the entire inflation.
+
+A second, independent audit result: even under the corrected protocol,
+cherry-picking the best of 50 seeds inflates macro-F1 by **+0.19 to +0.33**
+over the seed-median (`seed_selection_bias.csv`) — single-split reporting is
+unreliable in both directions.
+
+## What this repository contains
+
+1. **Experiment A — factor-decomposed leakage ablation**
+   (`experiments/exp_leakage_decomposition.py`). Six pipeline arms
+   (corrected; +imputer-on-all; +winsor-on-all; +scaler-on-all; all three
+   mild leaks; published order), 50 stratified 70/15/15 splits (seeds 0–49),
+   four models, paired-by-seed deltas with percentile intervals and Wilcoxon
+   signed-rank tests. Committed outputs in `results/leakage_decomposition/`.
+2. **Experiment B — split-conformal prediction sets (randomized APS)**
+   (`experiments/exp_conformal_aps.py`). Romano et al. (2020) adaptive
+   prediction sets over the archived out-of-fold probabilities, three outcome
+   framings (four classes; three disease stages; healthy vs sick), alpha in
+   {0.05, 0.10, 0.20}, 20 calibration/evaluation half-splits per
+   (seed, model, arm). Committed outputs in `results/conformal/`. Empirical
+   coverage tracks the guarantee (e.g. four classes, no class-weighting:
+   0.951 / 0.901 / 0.799 at alpha = 0.05 / 0.10 / 0.20; mean set size
+   1.25 / 1.11 / 0.93). In the binary framing at alpha = 0.10, 87% of
+   patients receive a single-class (confident) set at 98% accuracy — a
+   built-in referral rule.
+3. **Manuscript assets**
+   * `latex/algorithm1_factor_decomposed_leakage.tex` — Algorithm 1 as a
+     LaTeX `algorithm`/`algpseudocode` float.
+   * `latex/figure1_caption.tex` — caption for the architecture figure.
+   * `figures/render_fig1_architecture.py` — regenerates Figure 1
+     (dual-path pipeline diagram with the four leak-injection points).
+4. **Audit documentation**
+   * `docs/01_code_review_findings.md` — blocking defects found in the
+     original repository (execution-order bugs, notebook state, hygiene).
+   * `docs/02_novelty_framework.md` — the five-pillar novelty argument and
+     the evidence pointer for each pillar.
+   * `docs/03_reproduction_guide.md` — environment, runtimes, prerequisites
+     for Experiment B, and how outputs map to manuscript tables/figures.
+
+## Repository layout
+
+```
+hcv-leakage-audit/
+├── data/
+│   └── hcvdat0.csv                    raw UCI HCV data, 615 rows (unchanged)
+├── experiments/
+│   ├── exp_leakage_decomposition.py   Experiment A (self-contained; ~4 min CPU)
+│   └── exp_conformal_aps.py           Experiment B (needs archived OOF tables)
+├── figures/
+│   └── render_fig1_architecture.py    Figure 1 generator (Playwright)
+├── latex/
+│   ├── algorithm1_factor_decomposed_leakage.tex
+│   └── figure1_caption.tex
+├── results/
+│   ├── leakage_decomposition/
+│   │   ├── decomposition_summary.csv     median + 2.5/97.5 pct per arm x model
+│   │   ├── decomposition_deltas.csv      paired deltas + Wilcoxon p
+│   │   ├── seed_selection_bias.csv       best-of-50 vs seed-median
+│   │   ├── crosscheck_vs_repo.csv        independent re-run vs audit baseline
+│   │   ├── decomposition_50_seeds.csv    all 1,200 raw rows (50 seeds x 6 arms x 4 models)
+│   │   └── das_reanalysis_50_seeds.csv   audit reanalysis of the published pipeline
+│   ├── conformal/
+│   │   ├── aps_summary.csv               coverage/size by outcome x model x arm x alpha
+│   │   ├── aps_per_class_summary.csv     per-class coverage at alpha = 0.10
+│   │   └── aps_per_seed.csv              per-seed aggregates
+│   └── oof/                              fetch before Experiment B (docs/03)
+└── docs/
+    ├── 01_code_review_findings.md
+    ├── 02_novelty_framework.md
+    └── 03_reproduction_guide.md
+```
+
+## Quickstart
+
+```bash
+pip install -r requirements.txt
+
+# Experiment A: factor-decomposed leakage ablation (fully self-contained)
+python experiments/exp_leakage_decomposition.py
+
+# Experiment B: conformal prediction sets (first fetch results/oof/*.csv.gz,
+# see docs/03_reproduction_guide.md)
+python experiments/exp_conformal_aps.py
+
+# Figure 1 (optional): one-time `playwright install chromium`
+python figures/render_fig1_architecture.py
+```
+
+Experiment A overwrites the committed CSVs in `results/leakage_decomposition/`
+with freshly computed ones; re-running it should reproduce the committed
+numbers exactly (same seeds, same library versions modulo minor version drift).
+
+## Data provenance
+
+`data/hcvdat0.csv` is the unmodified UCI Machine Learning Repository file
+*HCV data (Liver Function Patients)* (Lichtinghagen, Klawonn & Hoffmann,
+2013) — 615 rows, `Category` in {blood donor, suspect blood donor, hepatitis,
+fibrosis, cirrhosis}, 31 missing lab values. It is redistributed here
+unchanged for reproducibility under the dataset's Creative Commons BY 4.0
+license.
+
+The archived out-of-fold probability tables consumed by Experiment B
+(`oof_*.csv.gz`) were produced by the original study's repeated 10-fold CV
+notebooks and live in the companion repository
+`omaralhajjaj4-star/hcv-ML-DS-project` under `results/`.
+
+## Citation
+
+If you use this audit or its numbers, please cite the manuscript (in
+preparation) and the UCI dataset above. A CITATION.cff will be added at
+submission time.
+
+## License
+
+MIT — see `LICENSE`. The dataset file keeps its own UCI license as noted
+above.

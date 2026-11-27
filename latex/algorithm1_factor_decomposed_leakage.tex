@@ -1,0 +1,39 @@
+% Algorithm 1 — factor-decomposed leakage quantification over 50 paired seeds.
+% Requires: \usepackage{algorithm} and \usepackage{algpseudocode}.
+% Drop-in float for the manuscript (placed before Section 2.12 in v3).
+
+\begin{algorithm}[t]
+\caption{Factor-decomposed leakage quantification over 50 paired seeds}
+\label{alg:leakage}
+\begin{algorithmic}[1]
+\Require UCI HCV cohort $D$ ($n=615$); models
+$\mathcal{M}=\{\text{LR},\text{DT},\text{RF},\text{SVM}\}$;
+seeds $r\in\{0,\dots,49\}$; arms
+$\mathcal{V}=\{\text{corrected},\text{+imputer},\text{+winsor},
+\text{+scaler},\text{+all-mild},\text{published-order}\}$
+\For{$r = 0,\dots,49$}
+  \State draw the stratified 70/15/15 split $S_r$ of the 615 real rows
+         (validation half unused)
+  \For{each arm $v \in \mathcal{V}$}
+    \If{$v = $ \emph{corrected}}
+      \State fit imputer, winsor limits, SMOTE ($k{=}4$) and scaler on
+             train($S_r$) only; apply the frozen transforms to test($S_r$)
+    \ElsIf{$v$ leaks exactly one step $f$}
+      \State fit only $f$ on all 615 rows before the split; keep the
+             remaining steps train-only \Comment{\emph{published-order} arm:
+             impute $\to$ winsorise $\to$ SMOTE $\to$ scale on all rows,
+             then split}
+    \EndIf
+    \For{each model $m\in\mathcal{M}$}
+      \State fit $m$ on the arm's training rows; predict test($S_r$); record
+             macro F1 (four real classes), balanced accuracy and accuracy
+    \EndFor
+  \EndFor
+\EndFor
+\State $\Delta_f(m,r) \gets$ leaky-arm metric $-$ corrected-arm metric,
+       matched on $(m,r)$
+\State \textbf{report} median $\Delta_f$ over seeds with the
+       2.5th--97.5th percentile interval and two-sided Wilcoxon signed-rank
+       $p$ \Comment{paired by seed; cf.\ Table 6 and Figure 10}
+\end{algorithmic}
+\end{algorithm}
