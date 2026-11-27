@@ -145,7 +145,7 @@ HTML = """<!DOCTYPE html>
           <div class="step-desc">all 615 rows &#183; 9 analytes + Age, Sex</div></div></div></div>
         <div class="step"><div class="step-main"><div class="step-num">2</div>
           <div class="step-txt"><div class="step-title">Mean imputation</div>
-          <div class="step-desc">31 missing values filled before any split</div></div></div>
+          <div class="step-desc">31 missing values filled before any split</div></div>
           <div class="chip">fit on all rows</div></div>
         <div class="step"><div class="step-main"><div class="step-num">3</div>
           <div class="step-txt"><div class="step-title">Winsorising (5th&#8211;95th pct)</div>
