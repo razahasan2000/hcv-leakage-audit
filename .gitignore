@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Office lock files and binaries (hygiene fix: the companion repo ignored
+# *.xslx — a typo — so xlsx files were never actually ignored)
+~$*
+*.xlsx
+*.docx
+*.pptx
+*.pbix
+
+# Regenerable figures (see docs/03_reproduction_guide.md)
+figures/*.png
+figures/*.html
+results/**/*.png
+
+# Large raw tables that regenerate deterministically from the committed
+# data + code + seeds (all summary tables stay committed)
+results/conformal/aps_per_split.csv
+results/conformal/aps_per_class_raw.csv
+results/leakage_decomposition/decomposition_50_seeds.csv

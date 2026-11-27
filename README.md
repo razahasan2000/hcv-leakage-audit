@@ -39,7 +39,9 @@ unreliable in both directions.
    (corrected; +imputer-on-all; +winsor-on-all; +scaler-on-all; all three
    mild leaks; published order), 50 stratified 70/15/15 splits (seeds 0–49),
    four models, paired-by-seed deltas with percentile intervals and Wilcoxon
-   signed-rank tests. Committed outputs in `results/leakage_decomposition/`.
+   signed-rank tests. Committed outputs in `results/leakage_decomposition/`
+   (summary, deltas, seed-selection bias and cross-check tables; the raw
+   50-seed table and figure regenerate deterministically in ~4 min).
 2. **Experiment B — split-conformal prediction sets (randomized APS)**
    (`experiments/exp_conformal_aps.py`). Romano et al. (2020) adaptive
    prediction sets over the archived out-of-fold probabilities, three outcome
@@ -85,8 +87,10 @@ hcv-leakage-audit/
 │   │   ├── decomposition_deltas.csv      paired deltas + Wilcoxon p
 │   │   ├── seed_selection_bias.csv       best-of-50 vs seed-median
 │   │   ├── crosscheck_vs_repo.csv        independent re-run vs audit baseline
-│   │   ├── decomposition_50_seeds.csv    all 1,200 raw rows (50 seeds x 6 arms x 4 models)
 │   │   └── das_reanalysis_50_seeds.csv   audit reanalysis of the published pipeline
+│   │                                     (decomposition_50_seeds.csv, the 1,200-row raw
+│   │                                      table, regenerates in ~4 min via Experiment A
+│   │                                      and is git-ignored rather than committed)
 │   ├── conformal/
 │   │   ├── aps_summary.csv               coverage/size by outcome x model x arm x alpha
 │   │   ├── aps_per_class_summary.csv     per-class coverage at alpha = 0.10
