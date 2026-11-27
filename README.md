@@ -124,12 +124,13 @@ numbers exactly (same seeds, same library versions modulo minor version drift).
 
 ## Data provenance
 
-`data/hcvdat0.csv` is the unmodified UCI Machine Learning Repository file
+`data/hcvdat0.csv` is the UCI Machine Learning Repository file
 *HCV data (Liver Function Patients)* (Lichtinghagen, Klawonn & Hoffmann,
 2013) — 615 rows, `Category` in {blood donor, suspect blood donor, hepatitis,
-fibrosis, cirrhosis}, 31 missing lab values. It is redistributed here
-unchanged for reproducibility under the dataset's Creative Commons BY 4.0
-license.
+fibrosis, cirrhosis}, 31 missing lab values. It is redistributed here for
+reproducibility under the dataset's Creative Commons BY 4.0 license; every
+value is byte-for-byte unchanged and only the line endings were normalised
+to LF (the upstream file uses CRLF).
 
 The archived out-of-fold probability tables consumed by Experiment B
 (`oof_*.csv.gz`) were produced by the original study's repeated 10-fold CV
