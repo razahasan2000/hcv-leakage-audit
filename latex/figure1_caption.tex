@@ -12,8 +12,13 @@ synthetic rows derived from test-half donors can enter the training half;
 re-running this order over 50 seeds gives a median macro F1 of 0.89--0.99
 over the four real classes. (B)~The corrected protocol used throughout this
 study: the split is drawn first (50 seeds) and every transform is fitted on
-the training rows only, giving 0.52--0.61. The strip underneath decomposes
-the gap: only oversampling before the split carries the inflation, and the
-dashed card marks the conformal extension of Section~2.12.}
+the training rows only, giving 0.52--0.61. The strip underneath shows the
+four-factor ablation: leaking each factor alone into the corrected order
+(imputer, winsor limits, scaler: $\Delta = 0.000$, all n.s.; SMOTE before
+the split isolated: $\Delta = +0.08$ to $+0.35$, $p \le 4.0\times10^{-7}$),
+and removing any single factor from the published order changes macro F1 by
+at most $0.004$ (n.s.), so the oversampling step carries the inflation
+through both the training and the test half. The dashed card marks the
+conformal extension of Section~2.12.}
 \label{fig:orders}
 \end{figure}

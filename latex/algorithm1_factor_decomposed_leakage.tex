@@ -1,6 +1,9 @@
 % Algorithm 1 — factor-decomposed leakage quantification over 50 paired seeds.
-% Requires: \usepackage{algorithm} and \usepackage{algpseudocode}.
+% Requires: \usepackage{algorithm}, \usepackage{algpseudocode}, \usepackage{amsmath}.
 % Drop-in float for the manuscript (placed before Section 2.12 in v3).
+% Covers both ablation directions of Experiment A/A2 (P1a):
+%   family A: add-one-in onto the corrected protocol (incl. SMOTE isolated);
+%   family B: leave-one-out from the published order.
 
 \begin{algorithm}[t]
 \caption{Factor-decomposed leakage quantification over 50 paired seeds}
@@ -8,32 +11,42 @@
 \begin{algorithmic}[1]
 \Require UCI HCV cohort $D$ ($n=615$); models
 $\mathcal{M}=\{\text{LR},\text{DT},\text{RF},\text{SVM}\}$;
-seeds $r\in\{0,\dots,49\}$; arms
-$\mathcal{V}=\{\text{corrected},\text{+imputer},\text{+winsor},
-\text{+scaler},\text{+all-mild},\text{published-order}\}$
+seeds $r\in\{0,\dots,49\}$; leakage factors
+$\mathcal{F}=\{\text{imputer},\text{winsor},\text{scaler},\text{SMOTE}\}$
 \For{$r = 0,\dots,49$}
   \State draw the stratified 70/15/15 split $S_r$ of the 615 real rows
          (validation half unused)
-  \For{each arm $v \in \mathcal{V}$}
-    \If{$v = $ \emph{corrected}}
-      \State fit imputer, winsor limits, SMOTE ($k{=}4$) and scaler on
-             train($S_r$) only; apply the frozen transforms to test($S_r$)
-    \ElsIf{$v$ leaks exactly one step $f$}
-      \State fit only $f$ on all 615 rows before the split; keep the
-             remaining steps train-only \Comment{\emph{published-order} arm:
-             impute $\to$ winsorise $\to$ SMOTE $\to$ scale on all rows,
-             then split}
-    \EndIf
-    \For{each model $m\in\mathcal{M}$}
-      \State fit $m$ on the arm's training rows; predict test($S_r$); record
-             macro F1 (four real classes), balanced accuracy and accuracy
-    \EndFor
+  \For{each add-one-in arm $v$}  \Comment{family A: leak one factor into the
+         corrected order; test$(S_r)$ stays the same real patients}
+  \If{$v = $ \emph{corrected}}
+    \State fit imputer, winsor limits, SMOTE ($k{=}4$) and scaler on
+           train($S_r$) only; apply the frozen transforms to test($S_r$)
+  \ElsIf{$v$ adds factor $f\in\mathcal{F}$}
+    \State fit $f$ on all 615 real rows (for SMOTE: on the train${\cup}$test
+           pool, synthetic rows placed in train) before evaluation; keep the
+           remaining steps train-only
+  \ElsIf{$v = $ \emph{all-mild}}
+    \State leak \{imputer, winsor, scaler\} jointly; SMOTE stays train-only
+           \Comment{$=$ published order minus SMOTE}
+  \EndIf
+  \State fit $m\in\mathcal{M}$; predict test($S_r$); record metrics
+  \EndFor
+  \For{each leave-one-out arm $v$}  \Comment{\emph{family B: published order
+         minus one factor; balanced test set keeps synthetic rows}}
+    \State \emph{published}: impute $\to$ winsorise $\to$ SMOTE $\to$ scale
+           on all rows, then split the balanced pool
+    \State \emph{published}$-\,f$: return exactly one $f\in\mathcal{F}$ to
+           train-only fitting; the other three stay on all rows
+    \State fit $m\in\mathcal{M}$; predict the balanced test split; record
+           metrics
   \EndFor
 \EndFor
-\State $\Delta_f(m,r) \gets$ leaky-arm metric $-$ corrected-arm metric,
-       matched on $(m,r)$
-\State \textbf{report} median $\Delta_f$ over seeds with the
-       2.5th--97.5th percentile interval and two-sided Wilcoxon signed-rank
-       $p$ \Comment{paired by seed; cf.\ Table 6 and Figure 10}
+\State $\Delta_f^{+}(m,r) \gets$ one-factor arm metric $-$ corrected-arm
+       metric, matched on $(m,r)$ \Comment{direct isolation}
+\State $\Delta_f^{-}(m,r) \gets$ published metric $-$ (published$-f$)
+       metric, matched on $(m,r)$ \Comment{marginal cost of re-leaking $f$}
+\State \textbf{report} medians of $\Delta_f^{+}$ and $\Delta_f^{-}$ over
+       seeds with 2.5th--97.5th percentile intervals and two-sided Wilcoxon
+       signed-rank $p$ \Comment{paired by seed; cf.\ Table 6 and Figure 10}
 \end{algorithmic}
 \end{algorithm}

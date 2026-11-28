@@ -183,7 +183,7 @@ HTML = """<!DOCTYPE html>
           <div class="chip chip-green">seeds 0&#8211;49</div></div>
         <div class="step"><div class="step-main"><div class="step-num">3</div>
           <div class="step-txt"><div class="step-title">Mean imputation</div></div></div>
-          <div class="chip chip-green">train medians only</div></div>
+          <div class="chip chip-green">train means only</div></div>
         <div class="step"><div class="step-main"><div class="step-num">4</div>
           <div class="step-txt"><div class="step-title">Winsorising (5th&#8211;95th pct)</div></div></div>
           <div class="chip chip-green">train quantiles only</div></div>
@@ -207,17 +207,17 @@ HTML = """<!DOCTYPE html>
   </div>
 
   <div class="strip">
-    <div class="strip-label">Why? One factor reintroduced at a time, 50 paired seeds
-      (&#916; = median macro F1 over the four real classes)</div>
+    <div class="strip-label">Why? Four-factor ablation, 50 paired seeds — each factor leaked alone AND removed
+      from the published order (&#916; = median macro F1 over the four real classes)</div>
     <div class="strip-chips">
       <div class="factor"><div class="f-name">Mean imputer on all rows</div>
-        <div class="f-val">&#916; &#8776; 0 &#183; n.s.</div></div>
+        <div class="f-val">&#916; 0.000 &#183; p &#8805; 0.30</div></div>
       <div class="factor"><div class="f-name">Winsor limits on all rows</div>
-        <div class="f-val">&#916; &#8776; 0 &#183; n.s.</div></div>
+        <div class="f-val">&#916; 0.000 &#183; p &#8805; 0.08</div></div>
       <div class="factor"><div class="f-name">Scaler on all rows</div>
-        <div class="f-val">&#916; &#8776; 0 &#183; n.s.</div></div>
-      <div class="factor factor-hot"><div class="f-name">SMOTE before the split</div>
-        <div class="f-val">&#916; +0.28 to +0.44 &#183; p &#8804; 0.001</div></div>
+        <div class="f-val">&#916; 0.000 &#183; p &#8805; 0.61</div></div>
+      <div class="factor factor-hot"><div class="f-name">SMOTE before the split (isolated)</div>
+        <div class="f-val">&#916; +0.08 to +0.35 &#183; p &#8804; 4.0e-7</div></div>
     </div>
   </div>
 
@@ -230,7 +230,8 @@ HTML = """<!DOCTYPE html>
     </div>
     <div class="result result-delta">
       <div class="d-big">+0.28 to +0.44</div>
-      <div class="d-sub">macro F1 of pure evaluation bias<br>50 paired seeds &#183; all p &#8804; 0.001</div>
+      <div class="d-sub">total macro F1 of pure evaluation bias<br>+0.08 to +0.35 with SMOTE isolated alone<br>
+        50 paired seeds &#183; mild leaks all n.s.</div>
     </div>
     <div class="result result-b">
       <div class="r-head"><div class="badge badge-b">B</div>
