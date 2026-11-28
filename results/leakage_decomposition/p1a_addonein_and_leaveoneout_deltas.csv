@@ -1,0 +1,129 @@
+Family,Arm,Reference,Model,Metric,Delta median,Delta q025,Delta q975,Wilcoxon p (two-sided)
+A add-one-in,add_impute,corrected,Decision tree,Accuracy (%),0.0,0.0,1.0752688172043257,0.2984815121906411
+A add-one-in,add_impute,corrected,Decision tree,Macro F1 (5 classes),0.0,0.0,0.10071056623888247,0.2984849816592302
+A add-one-in,add_impute,corrected,Decision tree,Macro F1 (4 real classes),0.0,0.0,0.09046884740647516,0.2984849816592302
+A add-one-in,add_impute,corrected,Decision tree,Balanced accuracy,0.0,0.0,0.1183333333333334,0.2984849816592302
+A add-one-in,add_impute,corrected,Logistic regression,Accuracy (%),0.0,0.0,0.0,0.9956545054038674
+A add-one-in,add_impute,corrected,Logistic regression,Macro F1 (5 classes),0.0,0.0,0.013845146821050432,0.7912684037566327
+A add-one-in,add_impute,corrected,Logistic regression,Macro F1 (4 real classes),0.0,0.0,0.012916666666666769,0.7996027335318013
+A add-one-in,add_impute,corrected,Logistic regression,Balanced accuracy,0.0,0.0,0.0,0.9956545054038674
+A add-one-in,add_impute,corrected,Random forest,Accuracy (%),0.0,-0.8333333333333572,1.0752688172043225,0.6306689865464162
+A add-one-in,add_impute,corrected,Random forest,Macro F1 (5 classes),0.0,-0.058135421788048064,0.046892857142857146,0.8296228517905693
+A add-one-in,add_impute,corrected,Random forest,Macro F1 (4 real classes),0.0,-0.07266927723505996,0.05861607142857146,0.8296228517905693
+A add-one-in,add_impute,corrected,Random forest,Balanced accuracy,0.0,-0.051666666666666604,0.060666666666666584,0.6269424230687353
+A add-one-in,add_impute,corrected,SVM,Accuracy (%),0.0,0.0,0.0,0.7835304977741095
+A add-one-in,add_impute,corrected,SVM,Macro F1 (5 classes),0.0,0.0,0.0,0.7835304977741095
+A add-one-in,add_impute,corrected,SVM,Macro F1 (4 real classes),0.0,0.0,0.0,0.7835304977741095
+A add-one-in,add_impute,corrected,SVM,Balanced accuracy,0.0,0.0,0.0,0.7835304977741095
+A add-one-in,add_winsor,corrected,Decision tree,Accuracy (%),0.0,-2.9838709677419506,2.150537634408593,0.8547591992312038
+A add-one-in,add_winsor,corrected,Decision tree,Macro F1 (5 classes),0.0,-0.1418784183296378,0.10246965381244524,0.7997931711821427
+A add-one-in,add_winsor,corrected,Decision tree,Macro F1 (4 real classes),0.0,-0.17734802291204735,0.12808706726555652,0.8453238232579482
+A add-one-in,add_winsor,corrected,Decision tree,Balanced accuracy,0.0,-0.1830864197530864,0.1308641975308642,0.9137763203434905
+A add-one-in,add_winsor,corrected,Logistic regression,Accuracy (%),0.0,-1.0752688172043037,1.0752688172043257,0.7993964238018976
+A add-one-in,add_winsor,corrected,Logistic regression,Macro F1 (5 classes),0.0,-0.04855837127608784,0.02265016013796503,0.9511419868243114
+A add-one-in,add_winsor,corrected,Logistic regression,Macro F1 (4 real classes),0.0,-0.053685584868056635,0.038132439954110454,0.3853775135862316
+A add-one-in,add_winsor,corrected,Logistic regression,Balanced accuracy,0.0,-0.052222222222222225,0.06066666666666664,0.8034211605239292
+A add-one-in,add_winsor,corrected,Random forest,Accuracy (%),0.0,-2.1505376344086216,1.075268817204332,0.09558891200461628
+A add-one-in,add_winsor,corrected,Random forest,Macro F1 (5 classes),0.0,-0.11296588195930363,0.11059630137315729,0.07950631465854247
+A add-one-in,add_winsor,corrected,Random forest,Macro F1 (4 real classes),0.0,-0.1412073524491294,0.13824537671644654,0.07950631465854247
+A add-one-in,add_winsor,corrected,Random forest,Balanced accuracy,0.0,-0.09822222222222227,0.06666666666666671,0.0774770878778272
+A add-one-in,add_winsor,corrected,SVM,Accuracy (%),0.0,-0.8333333333333572,1.0752688172043037,0.3613202276607683
+A add-one-in,add_winsor,corrected,SVM,Macro F1 (5 classes),0.0,-0.0888972653362897,0.0808945963494697,0.6378674890060358
+A add-one-in,add_winsor,corrected,SVM,Macro F1 (4 real classes),0.0,-0.1111215816703621,0.10111824543683706,0.6378674890060358
+A add-one-in,add_winsor,corrected,SVM,Balanced accuracy,0.0,-0.051666666666666694,0.0666666666666666,0.3613332924995769
+A add-one-in,add_scale,corrected,Decision tree,Accuracy (%),0.0,0.0,0.0,0.9956545054038674
+A add-one-in,add_scale,corrected,Decision tree,Macro F1 (5 classes),0.0,-0.007504775237662421,0.0,0.7912684037566327
+A add-one-in,add_scale,corrected,Decision tree,Macro F1 (4 real classes),0.0,-0.00938096904707808,0.0,0.7912684037566327
+A add-one-in,add_scale,corrected,Decision tree,Balanced accuracy,0.0,0.0,0.0,0.9956545054038674
+A add-one-in,add_scale,corrected,Logistic regression,Accuracy (%),0.0,-1.0752688172043006,0.0,0.6069028449155103
+A add-one-in,add_scale,corrected,Logistic regression,Macro F1 (5 classes),0.0,-0.048596202993793344,0.0,0.4373389500678777
+A add-one-in,add_scale,corrected,Logistic regression,Macro F1 (4 real classes),0.0,-0.03161991276265451,0.012916666666666684,0.7902458977923927
+A add-one-in,add_scale,corrected,Logistic regression,Balanced accuracy,0.0,-0.0315555555555556,0.0,0.6031697854444308
+A add-one-in,add_scale,corrected,Random forest,Accuracy (%),0.0,0.0,0.0,0.9956545054038674
+A add-one-in,add_scale,corrected,Random forest,Macro F1 (5 classes),0.0,-0.0053799354818762244,0.0,0.6069131738209668
+A add-one-in,add_scale,corrected,Random forest,Macro F1 (4 real classes),0.0,-0.006724919352345297,0.0,0.6069131738209668
+A add-one-in,add_scale,corrected,Random forest,Balanced accuracy,0.0,0.0,0.0,0.9956545054038674
+A add-one-in,add_scale,corrected,SVM,Accuracy (%),0.0,-1.0752688172043037,0.8333333333333338,0.8107883568394552
+A add-one-in,add_scale,corrected,SVM,Macro F1 (5 classes),0.0,-0.04251051456779759,0.06289459634946959,0.8231987530280596
+A add-one-in,add_scale,corrected,SVM,Macro F1 (4 real classes),0.0,-0.053138143209746976,0.07861824543683692,0.8231987530280596
+A add-one-in,add_scale,corrected,SVM,Balanced accuracy,0.0,-0.052222222222222156,0.051666666666666514,0.8108001772558504
+A add-one-in,add_smote,corrected,Decision tree,Accuracy (%),1.0752688172043037,-6.209677419354847,9.435483870967749,0.008960511796582759
+A add-one-in,add_smote,corrected,Decision tree,Macro F1 (5 classes),0.27931737497505243,-0.057961843549061795,0.5257581908205061,2.433608869978343e-13
+A add-one-in,add_smote,corrected,Decision tree,Macro F1 (4 real classes),0.24484542247380942,0.021095130982271698,0.4813306515946297,8.881784197001252e-15
+A add-one-in,add_smote,corrected,Decision tree,Balanced accuracy,0.38172839506172845,-0.046802469135802605,0.6608641975308641,2.4868995751603507e-14
+A add-one-in,add_smote,corrected,Logistic regression,Accuracy (%),-3.225806451612904,-8.602150537634415,2.1505376344086184,1.1149373329275614e-07
+A add-one-in,add_smote,corrected,Logistic regression,Macro F1 (5 classes),0.1813183915787373,-0.0639712027638015,0.3174053343890144,2.2601653881793027e-10
+A add-one-in,add_smote,corrected,Logistic regression,Macro F1 (4 real classes),0.07781166510800963,-0.08500324529493639,0.29924799465240637,3.9920236538648624e-07
+A add-one-in,add_smote,corrected,Logistic regression,Balanced accuracy,0.3264197530864198,0.027938271604938336,0.5147283950617283,5.329070518200751e-15
+A add-one-in,add_smote,corrected,Random forest,Accuracy (%),4.838709677419359,2.1505376344086216,8.602150537634415,7.398614575580242e-10
+A add-one-in,add_smote,corrected,Random forest,Macro F1 (5 classes),0.44597008962091933,0.2318284321046626,0.6267195523049449,1.7763568394002505e-15
+A add-one-in,add_smote,corrected,Random forest,Macro F1 (4 real classes),0.3498890378303413,0.1687648811885978,0.5692858626462821,1.7763568394002505e-15
+A add-one-in,add_smote,corrected,Random forest,Balanced accuracy,0.5362962962962962,0.3771111111111112,0.6775308641975308,1.7763568394002505e-15
+A add-one-in,add_smote,corrected,SVM,Accuracy (%),4.301075268817215,-0.8333333333333572,8.360215053763449,2.1275915897756615e-09
+A add-one-in,add_smote,corrected,SVM,Macro F1 (5 classes),0.4468530590471202,0.2549110476499266,0.6139826868560186,1.7763568394002505e-15
+A add-one-in,add_smote,corrected,SVM,Macro F1 (4 real classes),0.33510985910743685,0.15479030643532202,0.5330835721131278,1.7763568394002505e-15
+A add-one-in,add_smote,corrected,SVM,Balanced accuracy,0.5417283950617283,0.4065308641975308,0.6505555555555556,1.7763568394002505e-15
+A add-one-in,add_mild3,corrected,Decision tree,Accuracy (%),0.0,-2.9838709677419506,2.150537634408593,0.35639222951714744
+A add-one-in,add_mild3,corrected,Decision tree,Macro F1 (5 classes),0.0,-0.1418784183296378,0.11174383661411959,0.8082334856757889
+A add-one-in,add_mild3,corrected,Decision tree,Macro F1 (4 real classes),0.0,-0.17734802291204735,0.1339951783672303,0.5343849653534901
+A add-one-in,add_mild3,corrected,Decision tree,Balanced accuracy,0.0,-0.1830864197530864,0.13333333333333347,0.3899497195786521
+A add-one-in,add_mild3,corrected,Logistic regression,Accuracy (%),0.0,-1.0752688172043037,1.075268817204332,0.797506393876534
+A add-one-in,add_mild3,corrected,Logistic regression,Macro F1 (5 classes),0.0,-0.08332032591579208,0.07992795605312437,0.9599481792892739
+A add-one-in,add_mild3,corrected,Logistic regression,Macro F1 (4 real classes),0.0,-0.10415040739474003,0.0749014178020968,0.41017525853843906
+A add-one-in,add_mild3,corrected,Logistic regression,Balanced accuracy,0.0,-0.0666666666666667,0.06666666666666665,0.8213824662482444
+A add-one-in,add_mild3,corrected,Random forest,Accuracy (%),0.0,-2.1505376344086216,1.908602150537633,0.17977399428331575
+A add-one-in,add_mild3,corrected,Random forest,Macro F1 (5 classes),0.0,-0.11382302481644649,0.13178571428571428,0.4102576099852572
+A add-one-in,add_mild3,corrected,Random forest,Macro F1 (4 real classes),0.0,-0.14227878102055802,0.1647321428571428,0.4102576099852572
+A add-one-in,add_mild3,corrected,Random forest,Balanced accuracy,0.0,-0.09822222222222227,0.11833333333333322,0.13581834012282404
+A add-one-in,add_mild3,corrected,SVM,Accuracy (%),0.0,-0.8333333333333572,1.0752688172043037,0.25821535218036673
+A add-one-in,add_mild3,corrected,SVM,Macro F1 (5 classes),0.0,-0.0669330708961917,0.0808945963494697,0.4898229101881493
+A add-one-in,add_mild3,corrected,SVM,Macro F1 (4 real classes),0.0,-0.08366633862023963,0.10111824543683706,0.4898229101881493
+A add-one-in,add_mild3,corrected,SVM,Balanced accuracy,0.0,-0.051666666666666694,0.06666666666666664,0.25824736410768334
+B leave-one-out,pub_no_impute,pub_fixed,Decision tree,Accuracy (%),0.0,-1.1403508771929804,1.390977443609025,0.5389773941410814
+B leave-one-out,pub_no_impute,pub_fixed,Decision tree,Macro F1 (5 classes),0.0,-0.011419970906887905,0.01396440993157706,0.5614172469676753
+B leave-one-out,pub_no_impute,pub_fixed,Decision tree,Macro F1 (4 real classes),0.0,-0.015489413731820164,0.017455512414471092,0.4738412128496139
+B leave-one-out,pub_no_impute,pub_fixed,Decision tree,Balanced accuracy,0.0,-0.011333069620253142,0.013962816455696084,0.7634272396323507
+B leave-one-out,pub_no_impute,pub_fixed,Logistic regression,Accuracy (%),0.0,-0.9461152882205486,0.695488721804525,0.4021825427867197
+B leave-one-out,pub_no_impute,pub_fixed,Logistic regression,Macro F1 (5 classes),0.0,-0.009553029285907932,0.007181362635624188,0.4431114652814009
+B leave-one-out,pub_no_impute,pub_fixed,Logistic regression,Macro F1 (4 real classes),0.0,-0.011941286607384893,0.008976703294530174,0.4431114652814009
+B leave-one-out,pub_no_impute,pub_fixed,Logistic regression,Balanced accuracy,0.0,-0.00945174050632914,0.006951740506329079,0.40270099143769933
+B leave-one-out,pub_no_impute,pub_fixed,Random forest,Accuracy (%),0.0,-0.4448621553884692,0.2506265664160452,0.7009758068126193
+B leave-one-out,pub_no_impute,pub_fixed,Random forest,Macro F1 (5 classes),0.0,-0.004464432011443325,0.0025322245326653697,0.669796700120203
+B leave-one-out,pub_no_impute,pub_fixed,Random forest,Macro F1 (4 real classes),0.0,-0.004378750394019451,0.0031652806658315435,0.624032654448589
+B leave-one-out,pub_no_impute,pub_fixed,Random forest,Balanced accuracy,0.0,-0.004437500000000016,0.0025000000000000577,0.7677225952829305
+B leave-one-out,pub_no_impute,pub_fixed,SVM,Accuracy (%),0.0,-0.2506265664160452,0.19423558897242366,0.7861369742375316
+B leave-one-out,pub_no_impute,pub_fixed,SVM,Macro F1 (5 classes),0.0,-0.002533448854874029,0.0019375756865501852,0.7902458977923927
+B leave-one-out,pub_no_impute,pub_fixed,SVM,Macro F1 (4 real classes),0.0,-0.0031668110685927954,0.002421969608187925,0.7902458977923927
+B leave-one-out,pub_no_impute,pub_fixed,SVM,Balanced accuracy,0.0,-0.0025000000000000577,0.001937499999999955,0.7738973356272927
+B leave-one-out,pub_no_winsor,pub_fixed,Decision tree,Accuracy (%),0.2506265664160452,-2.005012531328319,2.1992481203007426,0.17009686422810344
+B leave-one-out,pub_no_winsor,pub_fixed,Decision tree,Macro F1 (5 classes),0.0025647671938165972,-0.020098982772343243,0.022012334509780535,0.13549845162767582
+B leave-one-out,pub_no_winsor,pub_fixed,Decision tree,Macro F1 (4 real classes),0.003937958060764024,-0.021681781742446397,0.023591544903787696,0.24122024636948858
+B leave-one-out,pub_no_winsor,pub_fixed,Decision tree,Balanced accuracy,0.002452531645569578,-0.02001740506329134,0.022081487341772378,0.18768390417341507
+B leave-one-out,pub_no_winsor,pub_fixed,Logistic regression,Accuracy (%),-0.250626566416031,-1.5037593984962427,1.1967418546366013,0.11158088465376972
+B leave-one-out,pub_no_winsor,pub_fixed,Logistic regression,Macro F1 (5 classes),-0.002213633137527593,-0.015132677739790934,0.011966881768688912,0.11848533640686121
+B leave-one-out,pub_no_winsor,pub_fixed,Logistic regression,Macro F1 (4 real classes),-0.002767041421909533,-0.018915847174738397,0.014958602210860875,0.11848533640686121
+B leave-one-out,pub_no_winsor,pub_fixed,Logistic regression,Balanced accuracy,-0.0024999999999998357,-0.015049050632911311,0.012071202531645432,0.09875642613096954
+B leave-one-out,pub_no_winsor,pub_fixed,Random forest,Accuracy (%),0.0,-0.7518796992481214,0.44486215538846885,0.068135391577326
+B leave-one-out,pub_no_winsor,pub_fixed,Random forest,Macro F1 (5 classes),0.0,-0.0075442376022273935,0.004441416263807479,0.08121196289481637
+B leave-one-out,pub_no_winsor,pub_fixed,Random forest,Macro F1 (4 real classes),-0.0007259969105186115,-0.009430297002784197,0.0055517703297592496,0.05645869357570498
+B leave-one-out,pub_no_winsor,pub_fixed,Random forest,Balanced accuracy,0.0,-0.007524525316455613,0.004444620253164535,0.05675719037797237
+B leave-one-out,pub_no_winsor,pub_fixed,SVM,Accuracy (%),0.0,-0.2506265664160452,0.2506265664160452,0.6950586601628108
+B leave-one-out,pub_no_winsor,pub_fixed,SVM,Macro F1 (5 classes),0.0,-0.002555846102469184,0.002554568451055489,0.8179374248094422
+B leave-one-out,pub_no_winsor,pub_fixed,SVM,Macro F1 (4 real classes),0.0,-0.003194807628086485,0.003193210563819604,0.5683511343042535
+B leave-one-out,pub_no_winsor,pub_fixed,SVM,Balanced accuracy,0.0,-0.0025000000000000577,0.0025000000000000577,0.6510478372260882
+B leave-one-out,pub_no_scale,pub_fixed,Decision tree,Accuracy (%),0.0,0.0,0.0,0.7835304977741095
+B leave-one-out,pub_no_scale,pub_fixed,Decision tree,Macro F1 (5 classes),0.0,0.0,0.0,0.7835304977741095
+B leave-one-out,pub_no_scale,pub_fixed,Decision tree,Macro F1 (4 real classes),0.0,0.0,0.0,0.7835304977741095
+B leave-one-out,pub_no_scale,pub_fixed,Decision tree,Balanced accuracy,0.0,0.0,0.0,0.7835304977741095
+B leave-one-out,pub_no_scale,pub_fixed,Logistic regression,Accuracy (%),0.0,-0.250626566416042,0.0,0.4271969239338139
+B leave-one-out,pub_no_scale,pub_fixed,Logistic regression,Macro F1 (5 classes),0.0,-0.0025170430157201136,0.0,0.4272002952725773
+B leave-one-out,pub_no_scale,pub_fixed,Logistic regression,Macro F1 (4 real classes),0.0,-0.003146303769649944,0.0,0.4272002952725773
+B leave-one-out,pub_no_scale,pub_fixed,Logistic regression,Balanced accuracy,0.0,-0.0024999999999999467,0.0,0.4271969239338139
+B leave-one-out,pub_no_scale,pub_fixed,Random forest,Accuracy (%),0.0,0.0,0.0,1.0
+B leave-one-out,pub_no_scale,pub_fixed,Random forest,Macro F1 (5 classes),0.0,0.0,0.0,1.0
+B leave-one-out,pub_no_scale,pub_fixed,Random forest,Macro F1 (4 real classes),0.0,0.0,0.0,1.0
+B leave-one-out,pub_no_scale,pub_fixed,Random forest,Balanced accuracy,0.0,0.0,0.0,1.0
+B leave-one-out,pub_no_scale,pub_fixed,SVM,Accuracy (%),0.0,0.0,0.0,1.0
+B leave-one-out,pub_no_scale,pub_fixed,SVM,Macro F1 (5 classes),0.0,0.0,0.0,1.0
+B leave-one-out,pub_no_scale,pub_fixed,SVM,Macro F1 (4 real classes),0.0,0.0,0.0,1.0
+B leave-one-out,pub_no_scale,pub_fixed,SVM,Balanced accuracy,0.0,0.0,0.0,1.0
