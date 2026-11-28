@@ -38,6 +38,57 @@ After re-running, `decomposition_deltas.csv` should show, for
 Wilcoxon p = 1.8e-15; and |delta medians| ~ 0 for `le_impute`, `le_winsor`,
 `le_scale`, `le_mild_all` with p >= 0.13.
 
+## Experiment A2 (P1a) — four-factor ablation, direct isolation
+
+```bash
+python experiments/exp_p1a_factor_ablation.py          # all 50 seeds + finalize
+# or, in constrained environments (sandboxed shells kill long processes):
+python experiments/exp_p1a_factor_ablation.py 0 9      # chunk 1 of 5 (~2.5 min)
+python experiments/exp_p1a_factor_ablation.py 10 19    # ... repeat ...
+python experiments/exp_p1a_factor_ablation.py finalize # merge chunks + stats
+```
+
+* Self-contained: reads `data/hcvdat0.csv`, writes the `p1a_*` files and
+  `p1a_ablation_figure.png` into `results/leakage_decomposition/`.
+  Chunked runs leave intermediate `p1a_raw_part_<a>_<b>.csv` files that
+  `finalize` merges and deletes-by-ignores (delete them by hand once the
+  merged file is verified).
+* Runtime: ~12 minutes single-core (11 arms x 50 seeds x 4 models).
+* Arms — family A (add-one-in; test set = the same real patients as the
+  corrected arm in every variant, so deltas are exactly paired):
+  `corrected`, `add_impute`, `add_winsor`, `add_scale`, `add_smote`
+  (SMOTE fit on the train+test pool, ALL synthetic rows placed in train —
+  the test-side channel stays closed), `add_mild3` (the three mild leaks
+  jointly = published order minus SMOTE).
+  Family B (published-order family; the balanced test split keeps synthetic
+  rows, as in the published study): `pub_all` (faithful published order),
+  `pub_fixed` (same pipeline with the real-row split pre-assigned and
+  synthetic rows split 70/15/15 per class — the pairing anchor),
+  `pub_no_impute`, `pub_no_winsor`, `pub_no_scale` (leave-one-out: exactly
+  one mild step returned to train-only fitting).
+* Statistics: family A deltas paired vs `corrected`; family B deltas paired
+  vs `pub_fixed`; median, 2.5/97.5 percentiles, two-sided Wilcoxon
+  (`zero_method="zsplit"`). The SMOTE leave-one-out contrast
+  (`pub_all` minus `add_mild3`) is reported descriptively without a p-value
+  because the two arms use different test sets by design.
+* Built-in checks:
+  * `p1a_determinism_anchor.csv` — `pub_all` must reproduce Experiment A's
+    `le_smote_full` arm. Procedure is bit-identical per seed (verified
+    in-process); medians agree within |diff| <= 0.75 accuracy points and
+    0.008 macro-F1 (decision tree drifts slightly across BLAS reduction
+    orders; RF/SVM agree to 6 decimals). Tolerances: 1.0 pp / 0.01 F1.
+  * `p1a_machinery_consistency.csv` — family-B `pub_fixed` vs family-A
+    `add_mild3` (same SMOTE-clean pipeline, different test-set policies)
+    quantifies the test-side channel; |diff| = 0.24–0.41 macro-F1.
+
+### Expected output check (P1a)
+
+`p1a_factor_contribution_table.csv` (macro F1, 4 real classes) should show
+add-one-in delta medians of 0.000 for the three mild factors (p >= 0.08)
+and +0.078 / +0.245 / +0.350 / +0.335 (LR / DT / RF / SVM) for SMOTE
+(p = 4.0e-7 … 8.9e-15); leave-one-out deltas of at most ±0.004 for every
+mild factor (all n.s.).
+
 ## Experiment B — split-conformal prediction sets (APS)
 
 ```bash

@@ -22,10 +22,22 @@ the same dataset (Das et al., 2025, PLoS ONE; full citation in the manuscript).
 
 Accuracy medians move from 90.75–99.25% (published order) to 87.6–92.5%
 (corrected order). **Every point of the gap is evaluation bias, not model
-skill**: re-introducing the three *mild* leaks (imputer, winsor limits or
-scaler fitted on all rows) individually or combined shifts macro-F1 by a
-median of ~0 (all two-sided Wilcoxon p >= 0.13), while **SMOTE before the
-split** carries the entire inflation.
+skill**, and the four-factor ablation (Experiment A2) measures where it
+enters — in both directions:
+
+* **Add-one-in** (each factor leaked into the corrected order alone,
+  test set still real patients): the imputer, winsor limits and scaler
+  shift macro-F1 by a median of 0.000 (all two-sided Wilcoxon
+  p >= 0.08), while **SMOTE before the split alone adds +0.08 (LR) to
+  +0.35 (RF)**, p <= 4.0e-7 — through synthetic training rows alone.
+* **Leave-one-out** (each factor returned to train-only fitting inside
+  the published order): removing any single mild factor changes macro-F1
+  by at most 0.004 (all n.s.); only removing SMOTE collapses the score
+  (published 0.88–0.99 vs 0.55–0.63 with SMOTE train-only).
+* **Two contamination channels**: SMOTE-before-split inflates the score
+  both through training data (synthetic neighbours of test patients,
+  +0.08 to +0.35) and through the test set itself (synthetic rows
+  replacing real test patients, a further +0.24 to +0.41).
 
 A second, independent audit result: even under the corrected protocol,
 cherry-picking the best of 50 seeds inflates macro-F1 by **+0.19 to +0.33**
@@ -34,7 +46,7 @@ unreliable in both directions.
 
 ## What this repository contains
 
-1. **Experiment A — factor-decomposed leakage ablation**
+1. **Experiment A — leakage decomposition (by subtraction)**
    (`experiments/exp_leakage_decomposition.py`). Six pipeline arms
    (corrected; +imputer-on-all; +winsor-on-all; +scaler-on-all; all three
    mild leaks; published order), 50 stratified 70/15/15 splits (seeds 0–49),
@@ -43,7 +55,20 @@ unreliable in both directions.
    (summary, deltas, seed-selection bias, cross-check tables and the full
    1,200-row raw table; the bar figure regenerates deterministically in
    ~4 min).
-2. **Experiment B — split-conformal prediction sets (randomized APS)**
+2. **Experiment A2 (P1a) — four-factor ablation (direct isolation)**
+   (`experiments/exp_p1a_factor_ablation.py`). Extends Experiment A in both
+   directions: **add-one-in** onto the corrected order with SMOTE isolated
+   for the first time (synthetic rows all placed in train; the real test
+   patients untouched, so deltas are exactly paired), and **leave-one-out**
+   from the published order (each mild step returned to train-only fitting
+   inside the leaky pipeline, with a split-fixed pairing anchor). 11 arms x
+   50 seeds x 4 models = 2,200 rows. Committed outputs:
+   `p1a_factor_ablation_50_seeds.csv` (raw), `p1a_summary.csv`,
+   `p1a_addonein_and_leaveoneout_deltas.csv`,
+   `p1a_factor_contribution_table.csv` (headline), `p1a_machinery_consistency.csv`,
+   `p1a_determinism_anchor.csv`; the two-panel ablation figure regenerates
+   deterministically (`p1a_ablation_figure.png`).
+3. **Experiment B — split-conformal prediction sets (randomized APS)**
    (`experiments/exp_conformal_aps.py`). Romano et al. (2020) adaptive
    prediction sets over the archived out-of-fold probabilities, three outcome
    framings (four classes; three disease stages; healthy vs sick), alpha in
@@ -54,13 +79,14 @@ unreliable in both directions.
    1.25 / 1.11 / 0.93). In the binary framing at alpha = 0.10, 87% of
    patients receive a single-class (confident) set at 98% accuracy — a
    built-in referral rule.
-3. **Manuscript assets**
+4. **Manuscript assets**
    * `latex/algorithm1_factor_decomposed_leakage.tex` — Algorithm 1 as a
-     LaTeX `algorithm`/`algpseudocode` float.
+     LaTeX `algorithm`/`algpseudocode`/`amsmath` float (both ablation
+     directions).
    * `latex/figure1_caption.tex` — caption for the architecture figure.
    * `figures/render_fig1_architecture.py` — regenerates Figure 1
      (dual-path pipeline diagram with the four leak-injection points).
-4. **Audit documentation**
+5. **Audit documentation**
    * `docs/01_code_review_findings.md` — blocking defects found in the
      original repository (execution-order bugs, notebook state, hygiene).
    * `docs/02_novelty_framework.md` — the five-pillar novelty argument and
@@ -76,6 +102,7 @@ hcv-leakage-audit/
 │   └── hcvdat0.csv                    raw UCI HCV data, 615 rows (unchanged)
 ├── experiments/
 │   ├── exp_leakage_decomposition.py   Experiment A (self-contained; ~4 min CPU)
+│   ├── exp_p1a_factor_ablation.py     Experiment A2 (self-contained; ~12 min CPU)
 │   └── exp_conformal_aps.py           Experiment B (needs archived OOF tables)
 ├── figures/
 │   └── render_fig1_architecture.py    Figure 1 generator (Playwright)
@@ -89,7 +116,14 @@ hcv-leakage-audit/
 │   │   ├── seed_selection_bias.csv       best-of-50 vs seed-median
 │   │   ├── crosscheck_vs_repo.csv        independent re-run vs audit baseline
 │   │   ├── decomposition_50_seeds.csv    all 1,200 raw rows at full precision
-│   │   └── das_reanalysis_50_seeds.csv   audit reanalysis of the published pipeline
+│   │   ├── das_reanalysis_50_seeds.csv   audit reanalysis of the published pipeline
+│   │   ├── p1a_factor_ablation_50_seeds.csv  A2 raw, 2,200 rows (11 arms x 50 seeds)
+│   │   ├── p1a_summary.csv               A2 median + 2.5/97.5 pct per arm x model
+│   │   ├── p1a_addonein_and_leaveoneout_deltas.csv  A2 paired deltas both families
+│   │   ├── p1a_factor_contribution_table.csv  A2 headline: per-factor contributions
+│   │   ├── p1a_machinery_consistency.csv A2 family-B vs family-A sanity check
+│   │   ├── p1a_determinism_anchor.csv    A2 pub_all vs Experiment A crosscheck
+│   │   └── p1a_ablation_figure.png       A2 two-panel ablation figure
 │   ├── conformal/
 │   │   ├── aps_summary.csv               coverage/size by outcome x model x arm x alpha
 │   │   ├── aps_per_class_summary.csv     per-class coverage at alpha = 0.10
@@ -106,8 +140,14 @@ hcv-leakage-audit/
 ```bash
 pip install -r requirements.txt
 
-# Experiment A: factor-decomposed leakage ablation (fully self-contained)
+# Experiment A: leakage decomposition by subtraction (fully self-contained)
 python experiments/exp_leakage_decomposition.py
+
+# Experiment A2: four-factor ablation, direct isolation (self-contained;
+# chunked mode for constrained environments: pass seed ranges, then finalize)
+python experiments/exp_p1a_factor_ablation.py          # all 50 seeds + finalize
+python experiments/exp_p1a_factor_ablation.py 0 9      # ...or chunk 1 of 5
+python experiments/exp_p1a_factor_ablation.py finalize # merge chunks + stats
 
 # Experiment B: conformal prediction sets (first fetch results/oof/*.csv.gz,
 # see docs/03_reproduction_guide.md)

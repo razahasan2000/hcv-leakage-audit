@@ -13,13 +13,32 @@ evidence.
 Prior leakage studies (including our own audit) report the *total* effect of
 a leaky order. To our knowledge, no published work on this cohort (or on
 small, imbalanced clinical tabular data generally) decomposes the total into
-per-factor contributions with paired statistics. Result:
-imputer-on-all-rows Δ ≈ 0 (p >= 0.60), winsor-limits Δ ≈ 0 (p >= 0.13),
-scaler Δ ≈ 0 (p >= 0.43), all three combined Δ ≈ 0 (p >= 0.45), whereas
-SMOTE-before-split alone carries the full +0.28 to +0.44 macro-F1
-(p = 1.8e-15).
-Evidence: `results/leakage_decomposition/decomposition_deltas.csv`,
-`decomposition_summary.csv`; Algorithm 1 in `latex/`.
+per-factor contributions with paired statistics — measured in **both
+directions** (Experiment A2, `exp_p1a_factor_ablation.py`):
+
+* *Add-one-in* (each factor leaked alone into the corrected order; the
+  real test patients are untouched, so deltas are exactly paired by seed):
+  imputer-on-all-rows Δ median = 0.000 (p >= 0.30), winsor-limits Δ = 0.000
+  (p >= 0.08), scaler Δ = 0.000 (p >= 0.61), all three mild leaks jointly
+  Δ = 0.000 (p >= 0.41), whereas **SMOTE-before-split alone adds
+  +0.078 (LR) / +0.245 (DT) / +0.350 (RF) / +0.335 (SVM) macro-F1 over the
+  four real classes (p = 4.0e-7 to 8.9e-15)** — before a single synthetic
+  row reaches the test set.
+* *Leave-one-out* (each mild factor returned to train-only fitting inside
+  the published order, paired via the split-fixed anchor arm): removing any
+  one of them moves macro-F1 by at most 0.004 (all n.s.); the SMOTE-free
+  residual of the published pipeline (all-mild arm) is likewise ≈ 0. Only
+  removing SMOTE collapses the score (published-order medians 0.88–0.99 vs
+  0.55–0.63).
+* *Two contamination channels*: training-side (synthetic neighbours of test
+  patients: +0.08 to +0.35, measured directly) plus test-side (synthetic
+  rows replacing real test patients: +0.24 to +0.41, the published-minus-
+  all-mild contrast).
+
+Evidence: `results/leakage_decomposition/p1a_factor_contribution_table.csv`,
+`p1a_addonein_and_leaveoneout_deltas.csv`, `p1a_ablation_figure.png`, and
+the by-subtraction view in `decomposition_deltas.csv`; Algorithm 1 in
+`latex/`.
 
 **Claim hygiene.** "First / to our knowledge" statements must be backed by a
 formal related-work search before submission (Web of Science / Scopus /
