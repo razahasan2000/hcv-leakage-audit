@@ -1,6 +1,6 @@
 # HCV Leakage Audit — leakage-free evaluation, factor-decomposed leakage ablation, and conformal prediction sets for HCV staging
 
-This repository re-evaluates a published
+Companion code for a Q1 manuscript. This repository re-evaluates a published
 machine-learning pipeline for hepatitis-C staging on the UCI HCV cohort
 (615 patients, 9 serum analytes + Age/Sex), quantifies **exactly how much of
 its headline performance is evaluation bias rather than signal**, attributes
@@ -80,6 +80,11 @@ unreliable in both directions.
    patients receive a single-class (confident) set at 98% accuracy — a
    built-in referral rule.
 4. **Manuscript assets**
+   The companion manuscript (34 pp., 12 figures, 7 tables, Algorithm 1,
+   ~40 references) was finalized in November 2026; the compiled DOCX/PDF
+   are submission artifacts distributed separately — binaries are excluded
+   from this repository by design (see `.gitignore`), and every figure in
+   them regenerates from the committed scripts and data.
    * `latex/algorithm1_factor_decomposed_leakage.tex` — Algorithm 1 as a
      LaTeX `algorithm`/`algpseudocode`/`amsmath` float (both ablation
      directions).
@@ -178,9 +183,9 @@ notebooks and live in the companion repository
 
 ## Citation
 
-If you use this audit or its numbers, please cite the manuscript (in
-preparation) and the UCI dataset above. A CITATION.cff will be added at
-submission time.
+If you use this audit or its numbers, please cite the manuscript
+(completed November 2026, under submission) and the UCI dataset above.
+A CITATION.cff will be added at submission time.
 
 ## License
 
