@@ -1,0 +1,573 @@
+Seed,Family,Variant,Model,Accuracy (%),Macro F1 (5 classes),Macro F1 (4 real classes),Balanced accuracy,Train n,Test n,Synthetic in train,Synthetic in test
+0,A,add_impute,Decision tree,92.47,0.547,0.6838,0.5926,430,93,0,0
+0,A,add_impute,Logistic regression,94.62,0.6269,0.7836,0.6617,430,93,0,0
+0,A,add_impute,Random forest,93.55,0.5751,0.7188,0.5951,430,93,0,0
+0,A,add_impute,SVM,95.7,0.663,0.8287,0.6642,430,93,0,0
+0,A,add_mild3,Decision tree,92.47,0.547,0.6838,0.5926,430,93,0,0
+0,A,add_mild3,Logistic regression,95.7,0.6496,0.812,0.6642,430,93,0,0
+0,A,add_mild3,Random forest,93.55,0.5751,0.7188,0.5951,430,93,0,0
+0,A,add_mild3,SVM,96.77,0.6794,0.8492,0.6667,430,93,0,0
+0,A,add_scale,Decision tree,92.47,0.547,0.6838,0.5926,430,93,0,0
+0,A,add_scale,Logistic regression,95.7,0.6496,0.812,0.6642,430,93,0,0
+0,A,add_scale,Random forest,93.55,0.5751,0.7188,0.5951,430,93,0,0
+0,A,add_scale,SVM,95.7,0.663,0.8287,0.6642,430,93,0,0
+0,A,add_smote,Decision tree,93.55,0.8392,0.799,0.8835,2172,93,1742,0
+0,A,add_smote,Logistic regression,92.47,0.7678,0.7931,0.9185,2172,93,1742,0
+0,A,add_smote,Random forest,98.92,0.9702,0.9627,0.9975,2172,93,1742,0
+0,A,add_smote,SVM,96.77,0.9177,0.8971,0.9926,2172,93,1742,0
+0,A,add_winsor,Decision tree,92.47,0.547,0.6838,0.5926,430,93,0,0
+0,A,add_winsor,Logistic regression,95.7,0.6496,0.812,0.6642,430,93,0,0
+0,A,add_winsor,Random forest,93.55,0.5751,0.7188,0.5951,430,93,0,0
+0,A,add_winsor,SVM,96.77,0.6794,0.8492,0.6667,430,93,0,0
+0,A,corrected,Decision tree,92.47,0.547,0.6838,0.5926,430,93,0,0
+0,A,corrected,Logistic regression,95.7,0.6496,0.812,0.6642,430,93,0,0
+0,A,corrected,Random forest,93.55,0.5751,0.7188,0.5951,430,93,0,0
+0,A,corrected,SVM,95.7,0.663,0.8287,0.6642,430,93,0,0
+0,B,pub_all,Decision tree,97.75,0.9773,0.9747,0.9775,1865,400,1435,306
+0,B,pub_all,Logistic regression,89.75,0.8952,0.8706,0.8975,1865,400,1435,306
+0,B,pub_all,Random forest,99.5,0.995,0.9953,0.995,1865,400,1435,306
+0,B,pub_all,SVM,99.5,0.995,0.9937,0.995,1865,400,1435,306
+0,B,pub_fixed,Decision tree,96.49,0.9648,0.9623,0.965,1865,399,1435,307
+0,B,pub_fixed,Logistic regression,92.48,0.9243,0.9054,0.9248,1865,399,1435,307
+0,B,pub_fixed,Random forest,100,1,1,1,1865,399,1435,307
+0,B,pub_fixed,SVM,99.75,0.9975,0.9969,0.9975,1865,399,1435,307
+0,B,pub_no_impute,Decision tree,95.99,0.9598,0.9576,0.96,1865,399,1435,307
+0,B,pub_no_impute,Logistic regression,92.23,0.9217,0.9021,0.9223,1865,399,1435,307
+0,B,pub_no_impute,Random forest,100,1,1,1,1865,399,1435,307
+0,B,pub_no_impute,SVM,99.75,0.9975,0.9969,0.9975,1865,399,1435,307
+0,B,pub_no_scale,Decision tree,96.49,0.9648,0.9623,0.965,1865,399,1435,307
+0,B,pub_no_scale,Logistic regression,92.23,0.9217,0.9021,0.9223,1865,399,1435,307
+0,B,pub_no_scale,Random forest,100,1,1,1,1865,399,1435,307
+0,B,pub_no_scale,SVM,99.75,0.9975,0.9969,0.9975,1865,399,1435,307
+0,B,pub_no_winsor,Decision tree,97.49,0.9749,0.9701,0.975,1865,399,1435,307
+0,B,pub_no_winsor,Logistic regression,91.73,0.9163,0.8954,0.9173,1865,399,1435,307
+0,B,pub_no_winsor,Random forest,99.75,0.9975,0.9969,0.9975,1865,399,1435,307
+0,B,pub_no_winsor,SVM,99.75,0.9975,0.9969,0.9975,1865,399,1435,307
+1,A,add_impute,Decision tree,87.1,0.414,0.5175,0.4035,430,93,0,0
+1,A,add_impute,Logistic regression,91.4,0.4046,0.5057,0.4617,430,93,0,0
+1,A,add_impute,Random forest,92.47,0.4168,0.521,0.4642,430,93,0,0
+1,A,add_impute,SVM,93.55,0.5302,0.6627,0.5309,430,93,0,0
+1,A,add_mild3,Decision tree,87.1,0.414,0.5175,0.4035,430,93,0,0
+1,A,add_mild3,Logistic regression,91.4,0.4144,0.518,0.4617,430,93,0,0
+1,A,add_mild3,Random forest,93.55,0.5302,0.6627,0.5309,430,93,0,0
+1,A,add_mild3,SVM,93.55,0.5302,0.6627,0.5309,430,93,0,0
+1,A,add_scale,Decision tree,87.1,0.414,0.5175,0.4035,430,93,0,0
+1,A,add_scale,Logistic regression,91.4,0.4046,0.5057,0.4617,430,93,0,0
+1,A,add_scale,Random forest,92.47,0.4168,0.521,0.4642,430,93,0,0
+1,A,add_scale,SVM,93.55,0.5302,0.6627,0.5309,430,93,0,0
+1,A,add_smote,Decision tree,93.55,0.8204,0.7755,0.8568,2172,93,1742,0
+1,A,add_smote,Logistic regression,87.1,0.5897,0.4872,0.6494,2172,93,1742,0
+1,A,add_smote,Random forest,97.85,0.9254,0.9068,0.9309,2172,93,1742,0
+1,A,add_smote,SVM,95.7,0.9101,0.8876,0.9901,2172,93,1742,0
+1,A,add_winsor,Decision tree,87.1,0.414,0.5175,0.4035,430,93,0,0
+1,A,add_winsor,Logistic regression,91.4,0.4046,0.5057,0.4617,430,93,0,0
+1,A,add_winsor,Random forest,93.55,0.5302,0.6627,0.5309,430,93,0,0
+1,A,add_winsor,SVM,93.55,0.5302,0.6627,0.5309,430,93,0,0
+1,A,corrected,Decision tree,87.1,0.414,0.5175,0.4035,430,93,0,0
+1,A,corrected,Logistic regression,91.4,0.4046,0.5057,0.4617,430,93,0,0
+1,A,corrected,Random forest,92.47,0.4168,0.521,0.4642,430,93,0,0
+1,A,corrected,SVM,93.55,0.5302,0.6627,0.5309,430,93,0,0
+1,B,pub_all,Decision tree,95.75,0.9574,0.9498,0.9575,1865,400,1435,310
+1,B,pub_all,Logistic regression,90,0.8989,0.8752,0.9,1865,400,1435,310
+1,B,pub_all,Random forest,99.5,0.995,0.9953,0.995,1865,400,1435,310
+1,B,pub_all,SVM,99,0.9899,0.9889,0.99,1865,400,1435,310
+1,B,pub_fixed,Decision tree,95.74,0.9571,0.9511,0.9573,1865,399,1435,307
+1,B,pub_fixed,Logistic regression,91.23,0.9118,0.8913,0.9122,1865,399,1435,307
+1,B,pub_fixed,Random forest,99.5,0.995,0.9953,0.995,1865,399,1435,307
+1,B,pub_fixed,SVM,99.75,0.9975,0.9969,0.9975,1865,399,1435,307
+1,B,pub_no_impute,Decision tree,95.74,0.9571,0.9525,0.9573,1865,399,1435,307
+1,B,pub_no_impute,Logistic regression,91.23,0.9118,0.8913,0.9122,1865,399,1435,307
+1,B,pub_no_impute,Random forest,99.5,0.995,0.9953,0.995,1865,399,1435,307
+1,B,pub_no_impute,SVM,99.75,0.9975,0.9969,0.9975,1865,399,1435,307
+1,B,pub_no_scale,Decision tree,95.74,0.9571,0.9511,0.9573,1865,399,1435,307
+1,B,pub_no_scale,Logistic regression,91.23,0.9118,0.8913,0.9122,1865,399,1435,307
+1,B,pub_no_scale,Random forest,99.5,0.995,0.9953,0.995,1865,399,1435,307
+1,B,pub_no_scale,SVM,99.75,0.9975,0.9969,0.9975,1865,399,1435,307
+1,B,pub_no_winsor,Decision tree,96.49,0.9649,0.9577,0.9649,1865,399,1435,307
+1,B,pub_no_winsor,Logistic regression,91.23,0.9115,0.8909,0.9122,1865,399,1435,307
+1,B,pub_no_winsor,Random forest,99.25,0.9925,0.9937,0.9925,1865,399,1435,307
+1,B,pub_no_winsor,SVM,99.75,0.9975,0.9969,0.9975,1865,399,1435,307
+2,A,add_impute,Decision tree,89.25,0.5024,0.628,0.5101,430,93,0,0
+2,A,add_impute,Logistic regression,91.4,0.4689,0.5862,0.4509,430,93,0,0
+2,A,add_impute,Random forest,94.62,0.6206,0.7758,0.5867,430,93,0,0
+2,A,add_impute,SVM,92.47,0.4918,0.6148,0.4533,430,93,0,0
+2,A,add_mild3,Decision tree,88.17,0.4446,0.5558,0.4435,430,93,0,0
+2,A,add_mild3,Logistic regression,91.4,0.4689,0.5862,0.4509,430,93,0,0
+2,A,add_mild3,Random forest,94.62,0.6206,0.7758,0.5867,430,93,0,0
+2,A,add_mild3,SVM,92.47,0.4918,0.6148,0.4533,430,93,0,0
+2,A,add_scale,Decision tree,89.25,0.5024,0.628,0.5101,430,93,0,0
+2,A,add_scale,Logistic regression,91.4,0.4689,0.5862,0.4509,430,93,0,0
+2,A,add_scale,Random forest,94.62,0.6206,0.7758,0.5867,430,93,0,0
+2,A,add_scale,SVM,92.47,0.4918,0.6148,0.4533,430,93,0,0
+2,A,add_smote,Decision tree,93.55,0.809,0.8862,0.9852,2172,93,1742,0
+2,A,add_smote,Logistic regression,82.8,0.595,0.6604,0.8321,2172,93,1742,0
+2,A,add_smote,Random forest,98.92,0.9806,0.9757,0.9975,2172,93,1742,0
+2,A,add_smote,SVM,95.7,0.8664,0.9163,0.9901,2172,93,1742,0
+2,A,add_winsor,Decision tree,88.17,0.4446,0.5558,0.4435,430,93,0,0
+2,A,add_winsor,Logistic regression,91.4,0.4689,0.5862,0.4509,430,93,0,0
+2,A,add_winsor,Random forest,94.62,0.6206,0.7758,0.5867,430,93,0,0
+2,A,add_winsor,SVM,92.47,0.4918,0.6148,0.4533,430,93,0,0
+2,A,corrected,Decision tree,89.25,0.5024,0.628,0.5101,430,93,0,0
+2,A,corrected,Logistic regression,91.4,0.4689,0.5862,0.4509,430,93,0,0
+2,A,corrected,Random forest,94.62,0.6206,0.7758,0.5867,430,93,0,0
+2,A,corrected,SVM,92.47,0.4918,0.6148,0.4533,430,93,0,0
+2,B,pub_all,Decision tree,94,0.9401,0.9329,0.94,1865,400,1435,306
+2,B,pub_all,Logistic regression,87.5,0.874,0.844,0.875,1865,400,1435,306
+2,B,pub_all,Random forest,99.75,0.9975,0.9969,0.9975,1865,400,1435,306
+2,B,pub_all,SVM,99,0.9899,0.9874,0.99,1865,400,1435,306
+2,B,pub_fixed,Decision tree,96.99,0.9699,0.9686,0.97,1865,399,1435,307
+2,B,pub_fixed,Logistic regression,92.73,0.9265,0.9097,0.9272,1865,399,1435,307
+2,B,pub_fixed,Random forest,99,0.99,0.989,0.99,1865,399,1435,307
+2,B,pub_fixed,SVM,99.25,0.9925,0.9906,0.9925,1865,399,1435,307
+2,B,pub_no_impute,Decision tree,97.24,0.9725,0.9718,0.9725,1865,399,1435,307
+2,B,pub_no_impute,Logistic regression,91.98,0.9193,0.9007,0.9197,1865,399,1435,307
+2,B,pub_no_impute,Random forest,99.5,0.995,0.9953,0.995,1865,399,1435,307
+2,B,pub_no_impute,SVM,99.25,0.9925,0.9906,0.9925,1865,399,1435,307
+2,B,pub_no_scale,Decision tree,96.99,0.9699,0.9686,0.97,1865,399,1435,307
+2,B,pub_no_scale,Logistic regression,92.48,0.9241,0.9067,0.9247,1865,399,1435,307
+2,B,pub_no_scale,Random forest,99,0.99,0.989,0.99,1865,399,1435,307
+2,B,pub_no_scale,SVM,99.25,0.9925,0.9906,0.9925,1865,399,1435,307
+2,B,pub_no_winsor,Decision tree,96.24,0.9625,0.9625,0.9625,1865,399,1435,307
+2,B,pub_no_winsor,Logistic regression,91.98,0.9191,0.9005,0.9196,1865,399,1435,307
+2,B,pub_no_winsor,Random forest,99,0.99,0.989,0.99,1865,399,1435,307
+2,B,pub_no_winsor,SVM,99.25,0.9925,0.9906,0.9925,1865,399,1435,307
+3,A,add_impute,Decision tree,92.47,0.4848,0.606,0.4909,430,93,0,0
+3,A,add_impute,Logistic regression,92.47,0.434,0.5425,0.4267,430,93,0,0
+3,A,add_impute,Random forest,91.4,0.424,0.53,0.3867,430,93,0,0
+3,A,add_impute,SVM,91.4,0.5049,0.6311,0.4133,430,93,0,0
+3,A,add_mild3,Decision tree,92.47,0.4848,0.606,0.4909,430,93,0,0
+3,A,add_mild3,Logistic regression,92.47,0.434,0.5425,0.4267,430,93,0,0
+3,A,add_mild3,Random forest,92.47,0.504,0.63,0.4533,430,93,0,0
+3,A,add_mild3,SVM,92.47,0.5417,0.6771,0.4533,430,93,0,0
+3,A,add_scale,Decision tree,92.47,0.4848,0.606,0.4909,430,93,0,0
+3,A,add_scale,Logistic regression,92.47,0.434,0.5425,0.4267,430,93,0,0
+3,A,add_scale,Random forest,91.4,0.424,0.53,0.3867,430,93,0,0
+3,A,add_scale,SVM,91.4,0.5049,0.6311,0.4133,430,93,0,0
+3,A,add_smote,Decision tree,93.55,0.878,0.8475,0.9852,2172,93,1742,0
+3,A,add_smote,Logistic regression,96.77,0.8967,0.8709,0.9551,2172,93,1742,0
+3,A,add_smote,Random forest,100,1,1,1,2172,93,1742,0
+3,A,add_smote,SVM,98.92,0.9702,0.9627,0.9975,2172,93,1742,0
+3,A,add_winsor,Decision tree,92.47,0.4848,0.606,0.4909,430,93,0,0
+3,A,add_winsor,Logistic regression,92.47,0.434,0.5425,0.4267,430,93,0,0
+3,A,add_winsor,Random forest,92.47,0.504,0.63,0.4533,430,93,0,0
+3,A,add_winsor,SVM,92.47,0.5417,0.6771,0.4533,430,93,0,0
+3,A,corrected,Decision tree,92.47,0.4848,0.606,0.4909,430,93,0,0
+3,A,corrected,Logistic regression,92.47,0.434,0.5425,0.4267,430,93,0,0
+3,A,corrected,Random forest,91.4,0.424,0.53,0.3867,430,93,0,0
+3,A,corrected,SVM,91.4,0.5049,0.6311,0.4133,430,93,0,0
+3,B,pub_all,Decision tree,96.25,0.9624,0.9562,0.9625,1865,400,1435,308
+3,B,pub_all,Logistic regression,90.75,0.9068,0.8835,0.9075,1865,400,1435,308
+3,B,pub_all,Random forest,99.5,0.995,0.9937,0.995,1865,400,1435,308
+3,B,pub_all,SVM,99.25,0.9925,0.9906,0.9925,1865,400,1435,308
+3,B,pub_fixed,Decision tree,96.49,0.9647,0.962,0.9649,1865,399,1435,307
+3,B,pub_fixed,Logistic regression,88.97,0.8887,0.8625,0.8896,1865,399,1435,307
+3,B,pub_fixed,Random forest,99,0.9899,0.9905,0.99,1865,399,1435,307
+3,B,pub_fixed,SVM,99.25,0.9925,0.9921,0.9925,1865,399,1435,307
+3,B,pub_no_impute,Decision tree,96.49,0.9647,0.962,0.9649,1865,399,1435,307
+3,B,pub_no_impute,Logistic regression,89.22,0.8913,0.8657,0.8921,1865,399,1435,307
+3,B,pub_no_impute,Random forest,98.75,0.9874,0.9874,0.9875,1865,399,1435,307
+3,B,pub_no_impute,SVM,99.25,0.9925,0.9921,0.9925,1865,399,1435,307
+3,B,pub_no_scale,Decision tree,96.49,0.9647,0.962,0.9649,1865,399,1435,307
+3,B,pub_no_scale,Logistic regression,88.97,0.8887,0.8625,0.8896,1865,399,1435,307
+3,B,pub_no_scale,Random forest,99,0.9899,0.9905,0.99,1865,399,1435,307
+3,B,pub_no_scale,SVM,99.25,0.9925,0.9921,0.9925,1865,399,1435,307
+3,B,pub_no_winsor,Decision tree,96.74,0.9672,0.9636,0.9674,1865,399,1435,307
+3,B,pub_no_winsor,Logistic regression,88.22,0.8804,0.8521,0.8821,1865,399,1435,307
+3,B,pub_no_winsor,Random forest,98.75,0.9875,0.9859,0.9875,1865,399,1435,307
+3,B,pub_no_winsor,SVM,99.5,0.995,0.9953,0.995,1865,399,1435,307
+4,A,add_impute,Decision tree,90.32,0.4882,0.6103,0.4859,430,93,0,0
+4,A,add_impute,Logistic regression,92.47,0.5621,0.7026,0.5551,430,93,0,0
+4,A,add_impute,Random forest,90.32,0.4205,0.5256,0.4217,430,93,0,0
+4,A,add_impute,SVM,91.4,0.4494,0.5617,0.4242,430,93,0,0
+4,A,add_mild3,Decision tree,89.25,0.4605,0.5756,0.4459,430,93,0,0
+4,A,add_mild3,Logistic regression,92.47,0.5621,0.7026,0.5551,430,93,0,0
+4,A,add_mild3,Random forest,91.4,0.5076,0.6345,0.4884,430,93,0,0
+4,A,add_mild3,SVM,91.4,0.4372,0.5465,0.4242,430,93,0,0
+4,A,add_scale,Decision tree,90.32,0.4882,0.6103,0.4859,430,93,0,0
+4,A,add_scale,Logistic regression,92.47,0.5621,0.7026,0.5551,430,93,0,0
+4,A,add_scale,Random forest,89.25,0.3705,0.4631,0.3551,430,93,0,0
+4,A,add_scale,SVM,91.4,0.4494,0.5617,0.4242,430,93,0,0
+4,A,add_smote,Decision tree,91.4,0.7589,0.8237,0.9427,2172,93,1742,0
+4,A,add_smote,Logistic regression,90.32,0.7643,0.7054,0.876,2172,93,1742,0
+4,A,add_smote,Random forest,96.77,0.8724,0.9239,0.9926,2172,93,1742,0
+4,A,add_smote,SVM,93.55,0.8171,0.8547,0.9852,2172,93,1742,0
+4,A,add_winsor,Decision tree,89.25,0.4834,0.6042,0.4835,430,93,0,0
+4,A,add_winsor,Logistic regression,92.47,0.5621,0.7026,0.5551,430,93,0,0
+4,A,add_winsor,Random forest,90.32,0.4371,0.5464,0.4217,430,93,0,0
+4,A,add_winsor,SVM,91.4,0.4372,0.5465,0.4242,430,93,0,0
+4,A,corrected,Decision tree,90.32,0.4882,0.6103,0.4859,430,93,0,0
+4,A,corrected,Logistic regression,92.47,0.5621,0.7026,0.5551,430,93,0,0
+4,A,corrected,Random forest,89.25,0.3705,0.4631,0.3551,430,93,0,0
+4,A,corrected,SVM,91.4,0.4494,0.5617,0.4242,430,93,0,0
+4,B,pub_all,Decision tree,95,0.9496,0.9417,0.95,1865,400,1435,310
+4,B,pub_all,Logistic regression,90,0.9004,0.8755,0.9,1865,400,1435,310
+4,B,pub_all,Random forest,99.5,0.995,0.9937,0.995,1865,400,1435,310
+4,B,pub_all,SVM,99.25,0.9925,0.9906,0.9925,1865,400,1435,310
+4,B,pub_fixed,Decision tree,94.24,0.9422,0.9293,0.9423,1865,399,1435,307
+4,B,pub_fixed,Logistic regression,89.72,0.8962,0.8718,0.8972,1865,399,1435,307
+4,B,pub_fixed,Random forest,98.5,0.9849,0.9827,0.9849,1865,399,1435,307
+4,B,pub_fixed,SVM,99.25,0.9925,0.9906,0.9925,1865,399,1435,307
+4,B,pub_no_impute,Decision tree,94.49,0.9448,0.9325,0.9448,1865,399,1435,307
+4,B,pub_no_impute,Logistic regression,88.72,0.8862,0.8592,0.8872,1865,399,1435,307
+4,B,pub_no_impute,Random forest,98.5,0.9849,0.9827,0.9849,1865,399,1435,307
+4,B,pub_no_impute,SVM,99,0.9899,0.9874,0.99,1865,399,1435,307
+4,B,pub_no_scale,Decision tree,94.24,0.9422,0.9293,0.9423,1865,399,1435,307
+4,B,pub_no_scale,Logistic regression,89.72,0.8962,0.8718,0.8972,1865,399,1435,307
+4,B,pub_no_scale,Random forest,98.5,0.9849,0.9827,0.9849,1865,399,1435,307
+4,B,pub_no_scale,SVM,99.25,0.9925,0.9906,0.9925,1865,399,1435,307
+4,B,pub_no_winsor,Decision tree,95.99,0.9599,0.9498,0.9599,1865,399,1435,307
+4,B,pub_no_winsor,Logistic regression,89.72,0.8965,0.8722,0.8972,1865,399,1435,307
+4,B,pub_no_winsor,Random forest,98.75,0.9874,0.9858,0.9874,1865,399,1435,307
+4,B,pub_no_winsor,SVM,99.25,0.9925,0.9906,0.9925,1865,399,1435,307
+5,A,add_impute,Decision tree,87.1,0.4071,0.5089,0.4143,430,93,0,0
+5,A,add_impute,Logistic regression,87.1,0.378,0.4725,0.3768,430,93,0,0
+5,A,add_impute,Random forest,92.47,0.4478,0.5597,0.4642,430,93,0,0
+5,A,add_impute,SVM,91.4,0.4261,0.5326,0.4242,430,93,0,0
+5,A,add_mild3,Decision tree,88.17,0.418,0.5225,0.4168,430,93,0,0
+5,A,add_mild3,Logistic regression,87.1,0.378,0.4725,0.3768,430,93,0,0
+5,A,add_mild3,Random forest,91.4,0.4261,0.5326,0.4242,430,93,0,0
+5,A,add_mild3,SVM,91.4,0.4261,0.5326,0.4242,430,93,0,0
+5,A,add_scale,Decision tree,87.1,0.4071,0.5089,0.4143,430,93,0,0
+5,A,add_scale,Logistic regression,87.1,0.378,0.4725,0.3768,430,93,0,0
+5,A,add_scale,Random forest,91.4,0.4261,0.5326,0.4242,430,93,0,0
+5,A,add_scale,SVM,90.32,0.4248,0.5311,0.4217,430,93,0,0
+5,A,add_smote,Decision tree,94.62,0.8254,0.9068,0.9877,2172,93,1742,0
+5,A,add_smote,Logistic regression,89.25,0.6973,0.7467,0.9111,2172,93,1742,0
+5,A,add_smote,Random forest,95.7,0.8378,0.9222,0.9901,2172,93,1742,0
+5,A,add_smote,SVM,95.7,0.8982,0.8727,0.9901,2172,93,1742,0
+5,A,add_winsor,Decision tree,88.17,0.418,0.5225,0.4168,430,93,0,0
+5,A,add_winsor,Logistic regression,87.1,0.378,0.4725,0.3768,430,93,0,0
+5,A,add_winsor,Random forest,91.4,0.4261,0.5326,0.4242,430,93,0,0
+5,A,add_winsor,SVM,91.4,0.4261,0.5326,0.4242,430,93,0,0
+5,A,corrected,Decision tree,87.1,0.4071,0.5089,0.4143,430,93,0,0
+5,A,corrected,Logistic regression,87.1,0.378,0.4725,0.3768,430,93,0,0
+5,A,corrected,Random forest,91.4,0.4261,0.5326,0.4242,430,93,0,0
+5,A,corrected,SVM,91.4,0.4261,0.5326,0.4242,430,93,0,0
+5,B,pub_all,Decision tree,96.75,0.9675,0.9609,0.9675,1865,400,1435,309
+5,B,pub_all,Logistic regression,90.25,0.9023,0.8825,0.9025,1865,400,1435,309
+5,B,pub_all,Random forest,99.75,0.9975,0.9969,0.9975,1865,400,1435,309
+5,B,pub_all,SVM,99.5,0.995,0.9937,0.995,1865,400,1435,309
+5,B,pub_fixed,Decision tree,96.74,0.9673,0.9638,0.9674,1865,399,1435,307
+5,B,pub_fixed,Logistic regression,89.47,0.8947,0.8715,0.8946,1865,399,1435,307
+5,B,pub_fixed,Random forest,98.75,0.9875,0.9874,0.9874,1865,399,1435,307
+5,B,pub_fixed,SVM,99,0.99,0.989,0.9899,1865,399,1435,307
+5,B,pub_no_impute,Decision tree,96.74,0.9673,0.9638,0.9674,1865,399,1435,307
+5,B,pub_no_impute,Logistic regression,89.72,0.8972,0.8745,0.8971,1865,399,1435,307
+5,B,pub_no_impute,Random forest,98.75,0.9875,0.9874,0.9874,1865,399,1435,307
+5,B,pub_no_impute,SVM,99,0.99,0.989,0.9899,1865,399,1435,307
+5,B,pub_no_scale,Decision tree,96.74,0.9673,0.9638,0.9674,1865,399,1435,307
+5,B,pub_no_scale,Logistic regression,89.47,0.8947,0.8715,0.8946,1865,399,1435,307
+5,B,pub_no_scale,Random forest,98.75,0.9875,0.9874,0.9874,1865,399,1435,307
+5,B,pub_no_scale,SVM,99,0.99,0.989,0.9899,1865,399,1435,307
+5,B,pub_no_winsor,Decision tree,96.24,0.9623,0.9575,0.9624,1865,399,1435,307
+5,B,pub_no_winsor,Logistic regression,89.72,0.8971,0.8745,0.8971,1865,399,1435,307
+5,B,pub_no_winsor,Random forest,99,0.99,0.9905,0.99,1865,399,1435,307
+5,B,pub_no_winsor,SVM,99,0.99,0.989,0.9899,1865,399,1435,307
+6,A,add_impute,Decision tree,92.47,0.5201,0.6501,0.5284,430,93,0,0
+6,A,add_impute,Logistic regression,95.7,0.7918,0.7398,0.7975,430,93,0,0
+6,A,add_impute,Random forest,94.62,0.5963,0.7454,0.5975,430,93,0,0
+6,A,add_impute,SVM,93.55,0.5369,0.6712,0.5309,430,93,0,0
+6,A,add_mild3,Decision tree,93.55,0.6229,0.7787,0.6217,430,93,0,0
+6,A,add_mild3,Logistic regression,95.7,0.7442,0.7636,0.7975,430,93,0,0
+6,A,add_mild3,Random forest,95.7,0.683,0.8537,0.6642,430,93,0,0
+6,A,add_mild3,SVM,93.55,0.5369,0.6712,0.5309,430,93,0,0
+6,A,add_scale,Decision tree,92.47,0.5201,0.6501,0.5284,430,93,0,0
+6,A,add_scale,Logistic regression,95.7,0.7918,0.7398,0.7975,430,93,0,0
+6,A,add_scale,Random forest,94.62,0.5963,0.7454,0.5975,430,93,0,0
+6,A,add_scale,SVM,93.55,0.5369,0.6712,0.5309,430,93,0,0
+6,A,add_smote,Decision tree,88.17,0.6058,0.7573,0.7111,2172,93,1742,0
+6,A,add_smote,Logistic regression,87.1,0.6537,0.6921,0.7778,2172,93,1742,0
+6,A,add_smote,Random forest,94.62,0.8151,0.8938,0.9877,2172,93,1742,0
+6,A,add_smote,SVM,95.7,0.8601,0.9084,0.9901,2172,93,1742,0
+6,A,add_winsor,Decision tree,93.55,0.6229,0.7787,0.6217,430,93,0,0
+6,A,add_winsor,Logistic regression,95.7,0.7442,0.7636,0.7975,430,93,0,0
+6,A,add_winsor,Random forest,95.7,0.683,0.8537,0.6642,430,93,0,0
+6,A,add_winsor,SVM,93.55,0.5369,0.6712,0.5309,430,93,0,0
+6,A,corrected,Decision tree,92.47,0.5201,0.6501,0.5284,430,93,0,0
+6,A,corrected,Logistic regression,95.7,0.7918,0.7398,0.7975,430,93,0,0
+6,A,corrected,Random forest,94.62,0.5963,0.7454,0.5975,430,93,0,0
+6,A,corrected,SVM,93.55,0.5369,0.6712,0.5309,430,93,0,0
+6,B,pub_all,Decision tree,97,0.9698,0.9669,0.97,1865,400,1435,314
+6,B,pub_all,Logistic regression,92.25,0.9231,0.907,0.9225,1865,400,1435,314
+6,B,pub_all,Random forest,98.5,0.9849,0.9874,0.985,1865,400,1435,314
+6,B,pub_all,SVM,97.75,0.9772,0.9731,0.9775,1865,400,1435,314
+6,B,pub_fixed,Decision tree,94.74,0.9471,0.9386,0.9475,1865,399,1435,307
+6,B,pub_fixed,Logistic regression,89.47,0.8921,0.8651,0.8947,1865,399,1435,307
+6,B,pub_fixed,Random forest,99,0.99,0.9875,0.99,1865,399,1435,307
+6,B,pub_fixed,SVM,99,0.99,0.9875,0.99,1865,399,1435,307
+6,B,pub_no_impute,Decision tree,94.49,0.9446,0.9371,0.945,1865,399,1435,307
+6,B,pub_no_impute,Logistic regression,89.22,0.8897,0.8622,0.8922,1865,399,1435,307
+6,B,pub_no_impute,Random forest,98.75,0.9875,0.9843,0.9875,1865,399,1435,307
+6,B,pub_no_impute,SVM,99,0.99,0.9875,0.99,1865,399,1435,307
+6,B,pub_no_scale,Decision tree,94.74,0.9471,0.9386,0.9475,1865,399,1435,307
+6,B,pub_no_scale,Logistic regression,89.47,0.8921,0.8651,0.8947,1865,399,1435,307
+6,B,pub_no_scale,Random forest,99,0.99,0.9875,0.99,1865,399,1435,307
+6,B,pub_no_scale,SVM,99,0.99,0.9875,0.99,1865,399,1435,307
+6,B,pub_no_winsor,Decision tree,95.24,0.9525,0.9485,0.9524,1865,399,1435,307
+6,B,pub_no_winsor,Logistic regression,90.48,0.902,0.8775,0.9048,1865,399,1435,307
+6,B,pub_no_winsor,Random forest,98.5,0.985,0.9812,0.985,1865,399,1435,307
+6,B,pub_no_winsor,SVM,99,0.99,0.9875,0.99,1865,399,1435,307
+7,A,add_impute,Decision tree,95.7,0.642,0.8025,0.6267,430,93,0,0
+7,A,add_impute,Logistic regression,95.7,0.7708,0.7135,0.76,430,93,0,0
+7,A,add_impute,Random forest,95.7,0.6675,0.8343,0.6267,430,93,0,0
+7,A,add_impute,SVM,93.55,0.5087,0.6358,0.4933,430,93,0,0
+7,A,add_mild3,Decision tree,95.7,0.642,0.8025,0.6267,430,93,0,0
+7,A,add_mild3,Logistic regression,95.7,0.7708,0.7135,0.76,430,93,0,0
+7,A,add_mild3,Random forest,95.7,0.6675,0.8343,0.6267,430,93,0,0
+7,A,add_mild3,SVM,93.55,0.5087,0.6358,0.4933,430,93,0,0
+7,A,add_scale,Decision tree,94.62,0.5753,0.7192,0.56,430,93,0,0
+7,A,add_scale,Logistic regression,95.7,0.7708,0.7135,0.76,430,93,0,0
+7,A,add_scale,Random forest,95.7,0.6675,0.8343,0.6267,430,93,0,0
+7,A,add_scale,SVM,93.55,0.5087,0.6358,0.4933,430,93,0,0
+7,A,add_smote,Decision tree,95.7,0.895,0.8688,0.9259,2172,93,1742,0
+7,A,add_smote,Logistic regression,92.47,0.7859,0.7324,0.8543,2172,93,1742,0
+7,A,add_smote,Random forest,100,1,1,1,2172,93,1742,0
+7,A,add_smote,SVM,100,1,1,1,2172,93,1742,0
+7,A,add_winsor,Decision tree,94.62,0.5753,0.7192,0.56,430,93,0,0
+7,A,add_winsor,Logistic regression,95.7,0.7708,0.7135,0.76,430,93,0,0
+7,A,add_winsor,Random forest,95.7,0.6675,0.8343,0.6267,430,93,0,0
+7,A,add_winsor,SVM,93.55,0.5087,0.6358,0.4933,430,93,0,0
+7,A,corrected,Decision tree,94.62,0.5753,0.7192,0.56,430,93,0,0
+7,A,corrected,Logistic regression,95.7,0.7708,0.7135,0.76,430,93,0,0
+7,A,corrected,Random forest,95.7,0.6675,0.8343,0.6267,430,93,0,0
+7,A,corrected,SVM,93.55,0.5087,0.6358,0.4933,430,93,0,0
+7,B,pub_all,Decision tree,97.75,0.9774,0.9748,0.9775,1865,400,1435,309
+7,B,pub_all,Logistic regression,88.25,0.8809,0.8527,0.8825,1865,400,1435,309
+7,B,pub_all,Random forest,100,1,1,1,1865,400,1435,309
+7,B,pub_all,SVM,99.75,0.9975,0.9969,0.9975,1865,400,1435,309
+7,B,pub_fixed,Decision tree,94.49,0.9448,0.9388,0.9449,1865,399,1435,307
+7,B,pub_fixed,Logistic regression,88.47,0.8849,0.8607,0.8846,1865,399,1435,307
+7,B,pub_fixed,Random forest,99,0.9899,0.992,0.99,1865,399,1435,307
+7,B,pub_fixed,SVM,99,0.9899,0.989,0.99,1865,399,1435,307
+7,B,pub_no_impute,Decision tree,94.24,0.9423,0.9358,0.9423,1865,399,1435,307
+7,B,pub_no_impute,Logistic regression,88.22,0.8822,0.8573,0.8821,1865,399,1435,307
+7,B,pub_no_impute,Random forest,99,0.9899,0.992,0.99,1865,399,1435,307
+7,B,pub_no_impute,SVM,99,0.9899,0.989,0.99,1865,399,1435,307
+7,B,pub_no_scale,Decision tree,94.49,0.9448,0.9388,0.9449,1865,399,1435,307
+7,B,pub_no_scale,Logistic regression,88.47,0.8849,0.8607,0.8846,1865,399,1435,307
+7,B,pub_no_scale,Random forest,99,0.9899,0.992,0.99,1865,399,1435,307
+7,B,pub_no_scale,SVM,99,0.9899,0.989,0.99,1865,399,1435,307
+7,B,pub_no_winsor,Decision tree,96.24,0.9622,0.9574,0.9625,1865,399,1435,307
+7,B,pub_no_winsor,Logistic regression,87.72,0.8772,0.8511,0.877,1865,399,1435,307
+7,B,pub_no_winsor,Random forest,98.5,0.9849,0.9857,0.985,1865,399,1435,307
+7,B,pub_no_winsor,SVM,98.75,0.9874,0.9858,0.9875,1865,399,1435,307
+8,A,add_impute,Decision tree,89.25,0.5046,0.5058,0.6543,430,93,0,0
+8,A,add_impute,Logistic regression,91.4,0.3502,0.4377,0.3975,430,93,0,0
+8,A,add_impute,Random forest,91.4,0.4489,0.5611,0.4617,430,93,0,0
+8,A,add_impute,SVM,91.4,0.349,0.4362,0.3975,430,93,0,0
+8,A,add_mild3,Decision tree,89.25,0.5046,0.5058,0.6543,430,93,0,0
+8,A,add_mild3,Logistic regression,91.4,0.349,0.4362,0.3975,430,93,0,0
+8,A,add_mild3,Random forest,92.47,0.5073,0.6341,0.5284,430,93,0,0
+8,A,add_mild3,SVM,91.4,0.349,0.4362,0.3975,430,93,0,0
+8,A,add_scale,Decision tree,88.17,0.3919,0.4899,0.4543,430,93,0,0
+8,A,add_scale,Logistic regression,91.4,0.3502,0.4377,0.3975,430,93,0,0
+8,A,add_scale,Random forest,91.4,0.4489,0.5611,0.4617,430,93,0,0
+8,A,add_scale,SVM,91.4,0.349,0.4362,0.3975,430,93,0,0
+8,A,add_smote,Decision tree,89.25,0.711,0.7887,0.9111,2172,93,1742,0
+8,A,add_smote,Logistic regression,88.17,0.6609,0.7011,0.8444,2172,93,1742,0
+8,A,add_smote,Random forest,98.92,0.9702,0.9627,0.9975,2172,93,1742,0
+8,A,add_smote,SVM,96.77,0.9209,0.9011,0.9926,2172,93,1742,0
+8,A,add_winsor,Decision tree,88.17,0.3919,0.4899,0.4543,430,93,0,0
+8,A,add_winsor,Logistic regression,91.4,0.3502,0.4377,0.3975,430,93,0,0
+8,A,add_winsor,Random forest,92.47,0.5073,0.6341,0.5284,430,93,0,0
+8,A,add_winsor,SVM,91.4,0.349,0.4362,0.3975,430,93,0,0
+8,A,corrected,Decision tree,88.17,0.3919,0.4899,0.4543,430,93,0,0
+8,A,corrected,Logistic regression,91.4,0.3502,0.4377,0.3975,430,93,0,0
+8,A,corrected,Random forest,91.4,0.4489,0.5611,0.4617,430,93,0,0
+8,A,corrected,SVM,91.4,0.349,0.4362,0.3975,430,93,0,0
+8,B,pub_all,Decision tree,95.75,0.9569,0.9508,0.9575,1865,400,1435,312
+8,B,pub_all,Logistic regression,87,0.8692,0.8396,0.87,1865,400,1435,312
+8,B,pub_all,Random forest,99.25,0.9925,0.9937,0.9925,1865,400,1435,312
+8,B,pub_all,SVM,99.25,0.9925,0.9922,0.9925,1865,400,1435,312
+8,B,pub_fixed,Decision tree,96.49,0.9649,0.9607,0.965,1865,399,1435,307
+8,B,pub_fixed,Logistic regression,90.98,0.9088,0.8876,0.9097,1865,399,1435,307
+8,B,pub_fixed,Random forest,99.75,0.9975,0.9984,0.9975,1865,399,1435,307
+8,B,pub_fixed,SVM,99.75,0.9975,0.9984,0.9975,1865,399,1435,307
+8,B,pub_no_impute,Decision tree,97.49,0.975,0.9733,0.975,1865,399,1435,307
+8,B,pub_no_impute,Logistic regression,89.72,0.8965,0.8722,0.8971,1865,399,1435,307
+8,B,pub_no_impute,Random forest,99.75,0.9975,0.9984,0.9975,1865,399,1435,307
+8,B,pub_no_impute,SVM,99.75,0.9975,0.9984,0.9975,1865,399,1435,307
+8,B,pub_no_scale,Decision tree,96.49,0.9649,0.9607,0.965,1865,399,1435,307
+8,B,pub_no_scale,Logistic regression,90.98,0.9088,0.8876,0.9097,1865,399,1435,307
+8,B,pub_no_scale,Random forest,99.75,0.9975,0.9984,0.9975,1865,399,1435,307
+8,B,pub_no_scale,SVM,99.75,0.9975,0.9984,0.9975,1865,399,1435,307
+8,B,pub_no_winsor,Decision tree,96.99,0.9699,0.9655,0.9699,1865,399,1435,307
+8,B,pub_no_winsor,Logistic regression,90.73,0.906,0.884,0.9072,1865,399,1435,307
+8,B,pub_no_winsor,Random forest,99.5,0.995,0.9953,0.995,1865,399,1435,307
+8,B,pub_no_winsor,SVM,99.5,0.995,0.9953,0.995,1865,399,1435,307
+9,A,add_impute,Decision tree,92.47,0.514,0.6425,0.4533,430,93,0,0
+9,A,add_impute,Logistic regression,95.7,0.6675,0.8343,0.6267,430,93,0,0
+9,A,add_impute,Random forest,94.62,0.6152,0.769,0.56,430,93,0,0
+9,A,add_impute,SVM,93.55,0.5396,0.6745,0.4933,430,93,0,0
+9,A,add_mild3,Decision tree,91.4,0.5169,0.6462,0.4884,430,93,0,0
+9,A,add_mild3,Logistic regression,94.62,0.6662,0.8328,0.6242,430,93,0,0
+9,A,add_mild3,Random forest,94.62,0.6318,0.7897,0.56,430,93,0,0
+9,A,add_mild3,SVM,92.47,0.4385,0.5481,0.4267,430,93,0,0
+9,A,add_scale,Decision tree,92.47,0.514,0.6425,0.4533,430,93,0,0
+9,A,add_scale,Logistic regression,94.62,0.6662,0.8328,0.6242,430,93,0,0
+9,A,add_scale,Random forest,94.62,0.6152,0.769,0.56,430,93,0,0
+9,A,add_scale,SVM,93.55,0.5396,0.6745,0.4933,430,93,0,0
+9,A,add_smote,Decision tree,90.32,0.6484,0.8104,0.716,2172,93,1742,0
+9,A,add_smote,Logistic regression,94.62,0.8254,0.9068,0.9877,2172,93,1742,0
+9,A,add_smote,Random forest,97.85,0.8975,0.9969,0.9951,2172,93,1742,0
+9,A,add_smote,SVM,97.85,0.9023,0.9612,0.9951,2172,93,1742,0
+9,A,add_winsor,Decision tree,91.4,0.5169,0.6462,0.4884,430,93,0,0
+9,A,add_winsor,Logistic regression,94.62,0.6662,0.8328,0.6242,430,93,0,0
+9,A,add_winsor,Random forest,94.62,0.6318,0.7897,0.56,430,93,0,0
+9,A,add_winsor,SVM,92.47,0.4301,0.5376,0.4267,430,93,0,0
+9,A,corrected,Decision tree,92.47,0.514,0.6425,0.4533,430,93,0,0
+9,A,corrected,Logistic regression,95.7,0.6675,0.8343,0.6267,430,93,0,0
+9,A,corrected,Random forest,94.62,0.6152,0.769,0.56,430,93,0,0
+9,A,corrected,SVM,93.55,0.5396,0.6745,0.4933,430,93,0,0
+9,B,pub_all,Decision tree,96,0.9597,0.9558,0.96,1865,400,1435,312
+9,B,pub_all,Logistic regression,90.5,0.9038,0.8813,0.905,1865,400,1435,312
+9,B,pub_all,Random forest,99.25,0.9925,0.9937,0.9925,1865,400,1435,312
+9,B,pub_all,SVM,99.25,0.9925,0.9921,0.9925,1865,400,1435,312
+9,B,pub_fixed,Decision tree,94.99,0.9499,0.9437,0.9499,1865,399,1435,307
+9,B,pub_fixed,Logistic regression,87.97,0.8793,0.8491,0.8796,1865,399,1435,307
+9,B,pub_fixed,Random forest,98.5,0.9849,0.9827,0.985,1865,399,1435,307
+9,B,pub_fixed,SVM,99,0.99,0.9875,0.99,1865,399,1435,307
+9,B,pub_no_impute,Decision tree,95.49,0.9549,0.95,0.9549,1865,399,1435,307
+9,B,pub_no_impute,Logistic regression,88.22,0.8817,0.8521,0.8821,1865,399,1435,307
+9,B,pub_no_impute,Random forest,98.75,0.9875,0.9859,0.9875,1865,399,1435,307
+9,B,pub_no_impute,SVM,99,0.99,0.9875,0.99,1865,399,1435,307
+9,B,pub_no_scale,Decision tree,94.99,0.9499,0.9437,0.9499,1865,399,1435,307
+9,B,pub_no_scale,Logistic regression,87.97,0.8793,0.8491,0.8796,1865,399,1435,307
+9,B,pub_no_scale,Random forest,98.5,0.9849,0.9827,0.985,1865,399,1435,307
+9,B,pub_no_scale,SVM,99,0.99,0.9875,0.99,1865,399,1435,307
+9,B,pub_no_winsor,Decision tree,94.74,0.9475,0.9408,0.9474,1865,399,1435,307
+9,B,pub_no_winsor,Logistic regression,89.47,0.8951,0.8689,0.8947,1865,399,1435,307
+9,B,pub_no_winsor,Random forest,98.75,0.9874,0.9858,0.9875,1865,399,1435,307
+9,B,pub_no_winsor,SVM,99.25,0.9925,0.9906,0.9925,1865,399,1435,307
+10,A,add_impute,Decision tree,90.32,0.4573,0.4716,0.5709,430,93,0,0
+10,A,add_impute,Logistic regression,92.47,0.5227,0.6534,0.5175,430,93,0,0
+10,A,add_impute,Random forest,92.47,0.4297,0.5371,0.4533,430,93,0,0
+10,A,add_impute,SVM,93.55,0.4872,0.6091,0.4933,430,93,0,0
+10,A,add_mild3,Decision tree,90.32,0.3678,0.4597,0.3733,430,93,0,0
+10,A,add_mild3,Logistic regression,91.4,0.4294,0.5368,0.4509,430,93,0,0
+10,A,add_mild3,Random forest,92.47,0.4964,0.6205,0.48,430,93,0,0
+10,A,add_mild3,SVM,93.55,0.4872,0.6091,0.4933,430,93,0,0
+10,A,add_scale,Decision tree,90.32,0.4573,0.4716,0.5709,430,93,0,0
+10,A,add_scale,Logistic regression,92.47,0.5227,0.6534,0.5175,430,93,0,0
+10,A,add_scale,Random forest,92.47,0.4297,0.5371,0.4533,430,93,0,0
+10,A,add_scale,SVM,93.55,0.4872,0.6091,0.4933,430,93,0,0
+10,A,add_smote,Decision tree,91.4,0.8063,0.8412,0.9802,2172,93,1742,0
+10,A,add_smote,Logistic regression,84.95,0.7097,0.6371,0.7995,2172,93,1742,0
+10,A,add_smote,Random forest,95.7,0.9101,0.8876,0.9901,2172,93,1742,0
+10,A,add_smote,SVM,98.92,0.9702,0.9627,0.9975,2172,93,1742,0
+10,A,add_winsor,Decision tree,90.32,0.3678,0.4597,0.3733,430,93,0,0
+10,A,add_winsor,Logistic regression,91.4,0.4294,0.5368,0.4509,430,93,0,0
+10,A,add_winsor,Random forest,92.47,0.4964,0.6205,0.48,430,93,0,0
+10,A,add_winsor,SVM,93.55,0.4872,0.6091,0.4933,430,93,0,0
+10,A,corrected,Decision tree,90.32,0.4573,0.4716,0.5709,430,93,0,0
+10,A,corrected,Logistic regression,92.47,0.5227,0.6534,0.5175,430,93,0,0
+10,A,corrected,Random forest,92.47,0.4297,0.5371,0.4533,430,93,0,0
+10,A,corrected,SVM,93.55,0.4872,0.6091,0.4933,430,93,0,0
+10,B,pub_all,Decision tree,97.25,0.9724,0.967,0.9725,1865,400,1435,305
+10,B,pub_all,Logistic regression,90.25,0.9022,0.8809,0.9025,1865,400,1435,305
+10,B,pub_all,Random forest,99,0.9899,0.992,0.99,1865,400,1435,305
+10,B,pub_all,SVM,98.75,0.9874,0.9857,0.9875,1865,400,1435,305
+10,B,pub_fixed,Decision tree,96.99,0.9699,0.9733,0.9699,1865,399,1435,307
+10,B,pub_fixed,Logistic regression,88.72,0.8862,0.8623,0.887,1865,399,1435,307
+10,B,pub_fixed,Random forest,99.5,0.995,0.9953,0.995,1865,399,1435,307
+10,B,pub_fixed,SVM,98.25,0.9822,0.9793,0.9825,1865,399,1435,307
+10,B,pub_no_impute,Decision tree,96.99,0.9699,0.9733,0.9699,1865,399,1435,307
+10,B,pub_no_impute,Logistic regression,88.72,0.8862,0.8623,0.887,1865,399,1435,307
+10,B,pub_no_impute,Random forest,99.5,0.995,0.9953,0.995,1865,399,1435,307
+10,B,pub_no_impute,SVM,98.5,0.9848,0.9825,0.985,1865,399,1435,307
+10,B,pub_no_scale,Decision tree,96.74,0.9674,0.9716,0.9674,1865,399,1435,307
+10,B,pub_no_scale,Logistic regression,88.72,0.8862,0.8623,0.887,1865,399,1435,307
+10,B,pub_no_scale,Random forest,99.5,0.995,0.9953,0.995,1865,399,1435,307
+10,B,pub_no_scale,SVM,98.25,0.9822,0.9793,0.9825,1865,399,1435,307
+10,B,pub_no_winsor,Decision tree,95.74,0.9572,0.9558,0.9574,1865,399,1435,307
+10,B,pub_no_winsor,Logistic regression,89.22,0.8911,0.8684,0.8921,1865,399,1435,307
+10,B,pub_no_winsor,Random forest,99.5,0.995,0.9953,0.995,1865,399,1435,307
+10,B,pub_no_winsor,SVM,98.5,0.9848,0.9825,0.985,1865,399,1435,307
+11,A,add_impute,Decision tree,88.17,0.4513,0.5641,0.5077,430,93,0,0
+11,A,add_impute,Logistic regression,92.47,0.4521,0.5651,0.5175,430,93,0,0
+11,A,add_impute,Random forest,91.4,0.4175,0.5219,0.4509,430,93,0,0
+11,A,add_impute,SVM,92.47,0.4764,0.5955,0.4533,430,93,0,0
+11,A,add_mild3,Decision tree,88.17,0.4488,0.5609,0.5077,430,93,0,0
+11,A,add_mild3,Logistic regression,93.55,0.4533,0.5667,0.52,430,93,0,0
+11,A,add_mild3,Random forest,91.4,0.4175,0.5219,0.4509,430,93,0,0
+11,A,add_mild3,SVM,92.47,0.4764,0.5955,0.4533,430,93,0,0
+11,A,add_scale,Decision tree,88.17,0.4416,0.552,0.5077,430,93,0,0
+11,A,add_scale,Logistic regression,92.47,0.4521,0.5651,0.5175,430,93,0,0
+11,A,add_scale,Random forest,91.4,0.4175,0.5219,0.4509,430,93,0,0
+11,A,add_scale,SVM,92.47,0.4764,0.5955,0.4533,430,93,0,0
+11,A,add_smote,Decision tree,86.02,0.5994,0.7493,0.7704,2172,93,1742,0
+11,A,add_smote,Logistic regression,89.25,0.6667,0.6667,0.836,2172,93,1742,0
+11,A,add_smote,Random forest,96.77,0.8893,0.8616,0.9284,2172,93,1742,0
+11,A,add_smote,SVM,94.62,0.8317,0.873,0.9877,2172,93,1742,0
+11,A,add_winsor,Decision tree,88.17,0.4584,0.573,0.5077,430,93,0,0
+11,A,add_winsor,Logistic regression,93.55,0.4533,0.5667,0.52,430,93,0,0
+11,A,add_winsor,Random forest,91.4,0.4175,0.5219,0.4509,430,93,0,0
+11,A,add_winsor,SVM,92.47,0.4764,0.5955,0.4533,430,93,0,0
+11,A,corrected,Decision tree,88.17,0.4513,0.5641,0.5077,430,93,0,0
+11,A,corrected,Logistic regression,92.47,0.4521,0.5651,0.5175,430,93,0,0
+11,A,corrected,Random forest,91.4,0.4175,0.5219,0.4509,430,93,0,0
+11,A,corrected,SVM,92.47,0.4764,0.5955,0.4533,430,93,0,0
+11,B,pub_all,Decision tree,98.5,0.9849,0.9843,0.985,1865,400,1435,308
+11,B,pub_all,Logistic regression,91.75,0.9183,0.8979,0.9175,1865,400,1435,308
+11,B,pub_all,Random forest,99.5,0.995,0.9953,0.995,1865,400,1435,308
+11,B,pub_all,SVM,99.5,0.995,0.9937,0.995,1865,400,1435,308
+11,B,pub_fixed,Decision tree,96.74,0.9674,0.9654,0.9675,1865,399,1435,307
+11,B,pub_fixed,Logistic regression,88.72,0.8866,0.8582,0.887,1865,399,1435,307
+11,B,pub_fixed,Random forest,99.25,0.9925,0.9921,0.9925,1865,399,1435,307
+11,B,pub_fixed,SVM,99.75,0.9975,0.9969,0.9975,1865,399,1435,307
+11,B,pub_no_impute,Decision tree,96.74,0.9674,0.9654,0.9675,1865,399,1435,307
+11,B,pub_no_impute,Logistic regression,88.72,0.8866,0.8582,0.887,1865,399,1435,307
+11,B,pub_no_impute,Random forest,99.5,0.995,0.9953,0.995,1865,399,1435,307
+11,B,pub_no_impute,SVM,99.75,0.9975,0.9969,0.9975,1865,399,1435,307
+11,B,pub_no_scale,Decision tree,96.74,0.9674,0.9654,0.9675,1865,399,1435,307
+11,B,pub_no_scale,Logistic regression,88.72,0.8866,0.8582,0.887,1865,399,1435,307
+11,B,pub_no_scale,Random forest,99.25,0.9925,0.9921,0.9925,1865,399,1435,307
+11,B,pub_no_scale,SVM,99.75,0.9975,0.9969,0.9975,1865,399,1435,307
+11,B,pub_no_winsor,Decision tree,93.73,0.9377,0.9283,0.9372,1865,399,1435,307
+11,B,pub_no_winsor,Logistic regression,88.72,0.8867,0.8584,0.8869,1865,399,1435,307
+11,B,pub_no_winsor,Random forest,99.5,0.995,0.9953,0.995,1865,399,1435,307
+11,B,pub_no_winsor,SVM,99.75,0.9975,0.9969,0.9975,1865,399,1435,307
+12,A,add_impute,Decision tree,86.02,0.4153,0.5191,0.4119,430,93,0,0
+12,A,add_impute,Logistic regression,92.47,0.5062,0.6328,0.4909,430,93,0,0
+12,A,add_impute,Random forest,91.4,0.4289,0.5361,0.4242,430,93,0,0
+12,A,add_impute,SVM,93.55,0.5396,0.6745,0.4933,430,93,0,0
+12,A,add_mild3,Decision tree,86.02,0.4153,0.5191,0.4119,430,93,0,0
+12,A,add_mild3,Logistic regression,92.47,0.5062,0.6328,0.4909,430,93,0,0
+12,A,add_mild3,Random forest,92.47,0.4606,0.5758,0.4642,430,93,0,0
+12,A,add_mild3,SVM,93.55,0.5396,0.6745,0.4933,430,93,0,0
+12,A,add_scale,Decision tree,86.02,0.4153,0.5191,0.4119,430,93,0,0
+12,A,add_scale,Logistic regression,92.47,0.5062,0.6328,0.4909,430,93,0,0
+12,A,add_scale,Random forest,91.4,0.4289,0.5361,0.4242,430,93,0,0
+12,A,add_scale,SVM,93.55,0.5396,0.6745,0.4933,430,93,0,0
+12,A,add_smote,Decision tree,87.1,0.6322,0.7902,0.7353,2172,93,1742,0
+12,A,add_smote,Logistic regression,83.87,0.6183,0.7104,0.8346,2172,93,1742,0
+12,A,add_smote,Random forest,93.55,0.7971,0.8713,0.9852,2172,93,1742,0
+12,A,add_smote,SVM,93.55,0.8122,0.8486,0.9852,2172,93,1742,0
+12,A,add_winsor,Decision tree,86.02,0.4153,0.5191,0.4119,430,93,0,0
+12,A,add_winsor,Logistic regression,92.47,0.5062,0.6328,0.4909,430,93,0,0
+12,A,add_winsor,Random forest,92.47,0.4606,0.5758,0.4642,430,93,0,0
+12,A,add_winsor,SVM,93.55,0.5396,0.6745,0.4933,430,93,0,0
+12,A,corrected,Decision tree,86.02,0.4153,0.5191,0.4119,430,93,0,0
+12,A,corrected,Logistic regression,92.47,0.5062,0.6328,0.4909,430,93,0,0
+12,A,corrected,Random forest,91.4,0.4289,0.5361,0.4242,430,93,0,0
+12,A,corrected,SVM,93.55,0.5396,0.6745,0.4933,430,93,0,0
+12,B,pub_all,Decision tree,95.5,0.9547,0.9494,0.955,1865,400,1435,306
+12,B,pub_all,Logistic regression,87.25,0.8714,0.8453,0.8725,1865,400,1435,306
+12,B,pub_all,Random forest,98,0.9799,0.9824,0.98,1865,400,1435,306
+12,B,pub_all,SVM,98.5,0.9849,0.9857,0.985,1865,400,1435,306
+12,B,pub_fixed,Decision tree,95.49,0.9545,0.9537,0.9549,1865,399,1435,307
+12,B,pub_fixed,Logistic regression,87.47,0.8748,0.8481,0.8746,1865,399,1435,307
+12,B,pub_fixed,Random forest,98.5,0.9849,0.9872,0.985,1865,399,1435,307
+12,B,pub_fixed,SVM,98.75,0.9874,0.9873,0.9875,1865,399,1435,307
+12,B,pub_no_impute,Decision tree,94.99,0.9495,0.9474,0.9499,1865,399,1435,307
+12,B,pub_no_impute,Logistic regression,87.47,0.8748,0.8481,0.8746,1865,399,1435,307
+12,B,pub_no_impute,Random forest,98.25,0.9823,0.984,0.9825,1865,399,1435,307
+12,B,pub_no_impute,SVM,98.75,0.9874,0.9873,0.9875,1865,399,1435,307
+12,B,pub_no_scale,Decision tree,95.49,0.9545,0.9537,0.9549,1865,399,1435,307
+12,B,pub_no_scale,Logistic regression,87.47,0.8748,0.8481,0.8746,1865,399,1435,307
+12,B,pub_no_scale,Random forest,98.5,0.9849,0.9872,0.985,1865,399,1435,307
+12,B,pub_no_scale,SVM,98.75,0.9874,0.9873,0.9875,1865,399,1435,307
+12,B,pub_no_winsor,Decision tree,94.99,0.9493,0.9456,0.9499,1865,399,1435,307
+12,B,pub_no_winsor,Logistic regression,87.97,0.8798,0.8543,0.8796,1865,399,1435,307
+12,B,pub_no_winsor,Random forest,98.25,0.9823,0.984,0.9825,1865,399,1435,307
+12,B,pub_no_winsor,SVM,98.75,0.9874,0.9873,0.9875,1865,399,1435,307
