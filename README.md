@@ -63,7 +63,10 @@ unreliable in both directions.
    from the published order (each mild step returned to train-only fitting
    inside the leaky pipeline, with a split-fixed pairing anchor). 11 arms x
    50 seeds x 4 models = 2,200 rows. Committed outputs:
-   `p1a_factor_ablation_50_seeds.csv` (raw), `p1a_summary.csv`,
+   `p1a_factor_ablation_50_seeds_part1.csv`–`part4.csv` (the raw
+   2,200-row table, committed as four seed-range files; concatenated
+   with the header row kept once, they reconstitute the full
+   `p1a_factor_ablation_50_seeds.csv` table), `p1a_summary.csv`,
    `p1a_addonein_and_leaveoneout_deltas.csv`,
    `p1a_factor_contribution_table.csv` (headline), `p1a_machinery_consistency.csv`,
    `p1a_determinism_anchor.csv`; the two-panel ablation figure regenerates
@@ -122,7 +125,10 @@ hcv-leakage-audit/
 │   │   ├── crosscheck_vs_repo.csv        independent re-run vs audit baseline
 │   │   ├── decomposition_50_seeds.csv    all 1,200 raw rows at full precision
 │   │   ├── das_reanalysis_50_seeds.csv   audit reanalysis of the published pipeline
-│   │   ├── p1a_factor_ablation_50_seeds.csv  A2 raw, 2,200 rows (11 arms x 50 seeds)
+│   │   ├── p1a_factor_ablation_50_seeds_part1.csv  A2 raw, seeds 0-12 (572 rows)
+│   │   ├── p1a_factor_ablation_50_seeds_part2.csv  A2 raw, seeds 13-24 (528 rows)
+│   │   ├── p1a_factor_ablation_50_seeds_part3.csv  A2 raw, seeds 25-37 (572 rows)
+│   │   ├── p1a_factor_ablation_50_seeds_part4.csv  A2 raw, seeds 38-49 (528 rows)
 │   │   ├── p1a_summary.csv               A2 median + 2.5/97.5 pct per arm x model
 │   │   ├── p1a_addonein_and_leaveoneout_deltas.csv  A2 paired deltas both families
 │   │   ├── p1a_factor_contribution_table.csv  A2 headline: per-factor contributions
