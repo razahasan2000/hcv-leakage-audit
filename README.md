@@ -1,6 +1,6 @@
 # HCV Leakage Audit — leakage-free evaluation, factor-decomposed leakage ablation, and conformal prediction sets for HCV staging
 
-Companion code for a Q1 manuscript. This repository re-evaluates a published
+This repository re-evaluates a published
 machine-learning pipeline for hepatitis-C staging on the UCI HCV cohort
 (615 patients, 9 serum analytes + Age/Sex), quantifies **exactly how much of
 its headline performance is evaluation bias rather than signal**, attributes
